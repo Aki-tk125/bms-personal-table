@@ -18,15 +18,6 @@
   "url": ""
  },
  {
-  "md5": "3223af2293e8b99c9dcb6a9e27bdca35",
-  "sha256": "c36c5285491697bc53f7790eb1483bbe90eb3891cbfadc7b7340acff88118f9b",
-  "title": "チョウの標本 [LA]",
-  "artist": "Process 2.3.1. obj:ラピス",
-  "level": "0 ウォーミングアップ",
-  "comment": "推定★4.5 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "849147834df6ecb66761ee73decd8e01",
   "sha256": "72c83a88185ab5ddc3085aa5c1b3aafa3cecdc9ae131cba42af1e47aef476bd6",
   "title": "School of Scramble",
@@ -243,15 +234,6 @@
   "url": ""
  },
  {
-  "md5": "2382e1c3fc2e4ef5d1e815da8235111b",
-  "sha256": "7254fb066505a83ea8f0142ef22ff59e0ad7f2edeba7aa3b0cb48798de2b8c4e",
-  "title": "x-Aria -frenzy mix-(another)",
-  "artist": "篠螺悠那 /A-zert",
-  "level": "0 ウォーミングアップ",
-  "comment": "推定★4.3 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "c3e1718761b7ca0118cc0ac4ced87704",
   "sha256": "868cf2589cdfb03e242c42dece8a09b02e385ae791ac37ff7fb55094b7f3e64a",
   "title": "さよならコスモノート",
@@ -438,15 +420,6 @@
   "artist": "Εσοπτρον/差分 赤い人",
   "level": "0 ウォーミングアップ",
   "comment": "推定★4.1 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "356fbb97fa6adcae12a1d1df82793d0d",
-  "sha256": "661b43cd288fde4a2555060cbb43953cac8b9ee1c3e00ac8d30c3df89b8a5bdf",
-  "title": "Tsukuyomi [ANOTHER7]",
-  "artist": "Lime",
-  "level": "0 ウォーミングアップ",
-  "comment": "推定★4.0 / 現在:未プレイ",
   "url": ""
  },
  {
@@ -720,15 +693,6 @@
   "url": ""
  },
  {
-  "md5": "5f8a4956f3a28633743a2499e9bb2084",
-  "sha256": "5ff45df49670d1e825f9ad8ae22b66ebbff4998aeffe671ae029e19ebec406a0",
-  "title": "未来予想図に淡い希望を 「第1話 物量」",
-  "artist": "kei_iwata / KeiuO + 内村徹",
-  "level": "0 ウォーミングアップ",
-  "comment": "推定★4.0 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "0538a34b88f31b0cfdb07777b0679b71",
   "sha256": "a9cfbb2fe4abc984fd2852b0f90a5233301c2941652d8305015c030eabcc2890",
   "title": "毒茸伝説 (0310 Bootleg)",
@@ -882,15 +846,6 @@
   "url": ""
  },
  {
-  "md5": "8d85bd7862867b00fe4a087a76fc02f4",
-  "sha256": "0c40e393db44e93ba34f2b98fd3dda184b81821ff7b430c9299f78afab48e325",
-  "title": "hypocrite",
-  "artist": "ああああ",
-  "level": "0 ウォーミングアップ",
-  "comment": "推定★4.0 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "3c518fa1d78e2affd8e6e48e10910844",
   "sha256": "6e7218ad6b2863f2483a95fd65ccb97a2964024b9db53cdc1678362c258784a6",
   "title": "インフェルノシティ [SOUL METRO 地獄鉄 救号線 鷺梁津駅 AMUSETOWN]",
@@ -900,12 +855,48 @@
   "url": ""
  },
  {
-  "md5": "8c5e52719646a027b4d832ce115d98c2",
-  "sha256": "5934338bfd5492a6b916c1d9a9d2b040e0d4cd1614722b2e28aa8c2e3551e8a6",
-  "title": "#B2FFFF [SP INSANE]",
-  "artist": "tkqn14",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
+  "md5": "f79640dd583eda0e81bf23d394ed6a39",
+  "sha256": "7c68550b3a1d5b5d4a577b7e2dec53855b58a829c4cda8553c88943a0562b106",
+  "title": "円環の理 [ANOTHER]",
+  "artist": "鹿目まどか 佐倉杏子",
+  "level": "0 ウォーミングアップ",
+  "comment": "推定★4.0 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "58bd78f1e2c031bdb877c7d25fc43f90",
+  "sha256": "da76a54cae4a62620485dafb4359f3eddc2403f259ec38c713ba18b6f21f3a43",
+  "title": "図書室のエルザ [Library]",
+  "artist": "橘花音 かなえゆめ composed by nmk / obj:みすとん",
+  "level": "0 ウォーミングアップ",
+  "comment": "推定★4.0 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "477167b55aff10078a507bf76a9ea097",
+  "sha256": "19723d220cfa3c61e58052813762f073980c2ae785ebbb266336cb9d88fa4d5a",
+  "title": "地獄の業火で焼肉大会！？ [這韋爆亜]",
+  "artist": "さかみりと img:しぐれぷに子",
+  "level": "0 ウォーミングアップ",
+  "comment": "推定★4.0 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "18252aeb9cac298336bc762855d17519",
+  "sha256": "5ba770a84ee1cab912c63c1989b87570f0f3574a601c70a6745b5f15bf2a045b",
+  "title": "少女が見た日本の原風景-Spell Music Mix- -Nanatic-",
+  "artist": "nmk / 奈那樹",
+  "level": "0 ウォーミングアップ",
+  "comment": "推定★4.0 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "ea217d2dcfa4e42be99a1f094b5258c5",
+  "sha256": "1c308f3a4ea74e2bc83810d44390209ee764501e13810a70e93a40f35ffc5b3a",
+  "title": "真・千年女王 [HYPER]",
+  "artist": "Shiraishi",
+  "level": "0 ウォーミングアップ",
+  "comment": "推定★4.0 / 現在:未プレイ",
   "url": ""
  },
  {
@@ -918,109 +909,10 @@
   "url": ""
  },
  {
-  "md5": "3163cb3c5569646dfbe058a762206ae8",
-  "sha256": "878b9120dc1046fa7d399a80aa04024f0ab1cb397da17ba7fd835cebb30936cb",
-  "title": "Aether Sky [F]",
-  "artist": "DJ JUNOU",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "bebcb4ccdaa9b43840d91a7ccd13e355",
-  "sha256": "ba61a1d53f086ae8a44dd964627d8cf7dfc2bdf6c2941e92783555d0ab2557f1",
-  "title": "Amusing Reflection Rag. [Magical]",
-  "artist": "yukitani / DKN",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "302cc2b1cc7731b2f29796f4c4143047",
-  "sha256": "77dec325aaefa59d1759d016d18224bb1250938d61a7e64ce61dae23de741455",
-  "title": "Asphalt Crack [BEYOND_FIX]",
-  "artist": "∀S∀ obj:京町精華",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "cecc71ad38606af7f5282859d4be2287",
   "sha256": "3c9a8fbc662b99ff818ca12bc068c4b086366c4bb9cf2b31d2a5f9be4c13d9c8",
   "title": "Back 2 Oldskool [Dead Or Alive]",
   "artist": "vorbis",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "8a686cbf0baac8736554680ca095ef0e",
-  "sha256": "33e39e911002b45ec8cdda641df2da8a7e3a01c5d055119ae5a6a19e9a6f3d7d",
-  "title": "Burning×Warning! [SP INSANE]",
-  "artist": "MiKaDo feat. はらもりよしな",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "b1a7363b6d88d77bb2febc95bdc58390",
-  "sha256": "32e83a4667abab22e5564dc239263ee302019ea7d5dc28c141f06b221802b505",
-  "title": "CELESTITE [INSANE]",
-  "artist": "Delta",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "5e9dcfae52da50bc072e88eb1162684b",
-  "sha256": "6ffdf6bfb6f2de021cd368321a16b1df6a672ff66b8cd0cfffff0b7346027e54",
-  "title": "Cosmogazer [rainother]",
-  "artist": "翡乃イスカ",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "3513c32afa9745f0ace1eac16003710f",
-  "sha256": "d15bd6a3f0b1552e38d57beb97852728c9f1a3053482c12b6d8b9e1f0ad1535d",
-  "title": "DEATH SENTENCE (-w-)",
-  "artist": "kohaxy / nbunnyuwu",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "06047207dfad48b69f0332117e69e7f6",
-  "sha256": "be3b674328376b5ae1b02f463482edee94201d2808fee90e2d6a4c45fe97391b",
-  "title": "Derve [Grief]",
-  "artist": "Fl00t",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "099bba7a9dda938b26d5083d61c19cb1",
-  "sha256": "3625fe6f08a9728aa4af82f53722ae57ed3b2e8a62ca43eb3d8f2da184365fff",
-  "title": "Deublithick[HARD]",
-  "artist": "激辛マニア /差分赤い人",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "9dfd050b672a3f28058198c896a623e6",
-  "sha256": "e029447ba1828281b1e41ee8712a0b203cbf21dcfdcf466339ee0fb658d62ee9",
-  "title": "District IX [Insane]",
-  "artist": "nekomimi_STRaw",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "4c6b83d01a07901da835c387bdbd4dfc",
-  "sha256": "952eb434954d65eecb49427e435cd8be6fbfcd7b408a5a515ede9b3b78d22fb6",
-  "title": "Farewell, sunset clouds. [E]",
-  "artist": "SKY.",
   "level": "1 適正",
   "comment": "推定★5.0 / 現在:未プレイ",
   "url": ""
@@ -1044,109 +936,10 @@
   "url": ""
  },
  {
-  "md5": "3e601bd3f34ac8a247045da0e442f011",
-  "sha256": "b05c4f18b3efd84fe0d9f854afb7bf55d1c9f4087a92902a50b34ffb0c7f4848",
-  "title": "Gun to Childhead -Despair-",
-  "artist": "eicateve / Mentalstock",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "d1c385f99b7a276c407a80280aa3fa7d",
-  "sha256": "a9a2f0438a87cb2714b9911bf3a066eac92148f226ee24010d4a6898afc2b616",
-  "title": "LAST PROPOZE[INSANE]",
-  "artist": "あとぅす feat.橘花音",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "3e85c076857ccec48336ede25a49f22e",
-  "sha256": "9b1e468c8e1cd560ecfe11031f674947ca7c74ee3e933af399c6f3a36bcd31b7",
-  "title": "Let me go Seaside (Sao-Sao Brilliance Mix)",
-  "artist": "KARUT(Arr.アリスク大好きクン）",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "e30ff61541bc46fea30b81b3f37c60e2",
-  "sha256": "e586ca816cafbbf2bb81451583846cb12dbc57801ae343f570fcd4a8dc3b144f",
-  "title": "Lunatic of the Full-Moon (---)",
-  "artist": "sun3",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "74619d8216f1efcc9aaf040ad2ebd4f3",
-  "sha256": "649ccf70e726678a282e8c0eef5774324ae5254dd3617bef84bce39150092f06",
-  "title": "Lyzoande for sacrifice [Dif]",
-  "artist": "シア(CV:mia)×レイナ(CV:mirina) / Music:Sakamiya",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "282117118fdaa21e5108edef77028b96",
-  "sha256": "eebe4bfc0619c0b96f01e728031b18af3cc3e62d29bb31739d5ea7b65702cff6",
-  "title": "MANHATTAN  [Debut]",
-  "artist": "ゆんゆん",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "2041387d70474998bf74d2d793ef07cc",
-  "sha256": "2e0f00da6facafa9e80a559e564d38ed641b7a28f8b90d2d87d5ae4fe584f628",
-  "title": "MK-ULTRA [isocosa's 7k Insane]",
-  "artist": "Epic Sprite vs S.C.T.L",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "b11c5327a7a8300a9058e557b6da1039",
-  "sha256": "731c1e9b2631fc6fa8f2d446ad61219a0fbf2cda2bb13984a90afbc0cb04c040",
-  "title": "Marmot [INSANE]",
-  "artist": "Lian",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "4cc3a2ae8ae0bfff7b1bbe65c0093e2b",
   "sha256": "379df1a951ae1ca9aad2e9f4d9975c54987faf2c8a9e9783c250acc2a88ee618",
   "title": "NIRVANA [SP INSANE]",
   "artist": "Music : Zekk / Movie : vol-t",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "bc5d6b511313284a60a035f8019387ab",
-  "sha256": "77062754702c47707e9910f0556e87804044c1306673c90caaadcd515254482f",
-  "title": "Name of oath[HARD]",
-  "artist": "void feat. コツキミヤ , Gt. えば /差分 赤い人",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "d3991e330fae2d3ed978464312112569",
-  "sha256": "71f4ee7ffb0e3324bef2e2a09db8f042dab64b53c4c5f31c232afff64c14a203",
-  "title": "Operation_ALTAIR [CodeName-V.E.G.A.]",
-  "artist": "kinaphar vs dim. / obj:Lennon",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "16ce3a83a1e33743812cc59ffac21623",
-  "sha256": "cc71aff815eb86a7d50d6bd7495992f04b424c34797d9902555124c7aeb407d2",
-  "title": "Oracle [Cute]",
-  "artist": "Utuka",
   "level": "1 適正",
   "comment": "推定★5.0 / 現在:未プレイ",
   "url": ""
@@ -1161,55 +954,10 @@
   "url": ""
  },
  {
-  "md5": "5d16320ae4dbf25972da9e9770838787",
-  "sha256": "e8969837205b0ec38eb5f26cc152ee54ab1e60cc557afc4e2a4b2af604ed9d04",
-  "title": "REspEcT-B.A.U MIX- EX",
-  "artist": "はむ＆kyuu / NORE",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "af4a2231ed7c21fe28f5c9353775be39",
-  "sha256": "2d4fccd8e0cbadaf45357e8a0ab9ebd469d1575096c1523aaf854175ffcc2615",
-  "title": "Rainy [Runother]",
-  "artist": "Yu^ta",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "c39ac8cf82d1bc55fe36863f09569838",
-  "sha256": "5568cbddff520e8fd429894f81ca82544796a170360575796938e50b4569b0e5",
-  "title": "Rainy [雨]",
-  "artist": "Yu^ta obj. Limite + BAECON",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "bce7cf5bce1794770ce3ff3443bb7a71",
-  "sha256": "57a7f1bbcb8ae00092e170f148a7a8c721b019348062ff6f747e05ac1a801e7a",
-  "title": "Replica [ZOI]",
-  "artist": "Lime",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "4c0b315e31be4cd28c32520fb462a092",
   "sha256": "908640954ac52e618f90d25fa4f5e37308b197442c12d04bf68dca6340b191f3",
   "title": "STAGER [Polar-Lunar]",
   "artist": "Ras",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "ac0cb26f83c0301a63d515afa2c15aa2",
-  "sha256": "f2c7a3f38133de0ab8327e4f3adbc3d365c96a6b912ba5d0aad8dce849ebf4a9",
-  "title": "SYNCLiNC [SP INSANE]",
-  "artist": "Reku Mochizuki",
   "level": "1 適正",
   "comment": "推定★5.0 / 現在:未プレイ",
   "url": ""
@@ -1224,73 +972,10 @@
   "url": ""
  },
  {
-  "md5": "ae3875f342e6f9ac5d475e742fce6470",
-  "sha256": "56545f690b7a98388c3fdb2a2b26e4f298dddbb1cc945d6d5edbcfeb99ef1b56",
-  "title": "Stellaria [Antares]",
-  "artist": "Lime/obj:83929",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "c52c84fbbab7e81c093383814febf3bd",
-  "sha256": "63d486169a2a056566e8ec31fa5f21e9dc5e63229538e7c75b6eabe8f9a28fa7",
-  "title": "Teravolt[Volt Tackle]",
-  "artist": "かんざきしおん",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "d74812064b2bce92ea68f40b656ee2ab",
   "sha256": "f336d8cacdf6f865f1c80c00ced352ce8ede05ab0898808f03e25643ac106f90",
   "title": "Tragedia [HARD]",
   "artist": "Chicala Lpis (mov:Spring Sky)/obj:赤い人",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "de6853cfecc4848e5c7bb77bb4c1bf6c",
-  "sha256": "6baa4e157079e9571030935711ba28dec59773c19fa15e5e4c818e3b5e8bc4c4",
-  "title": "VERITAS [SP ANOTHER]",
-  "artist": "69 de 74",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "21b4c6161aa75946b0692ed375010f68",
-  "sha256": "5d929b1d2e53325c7a6d290e358ee74d64425b35caa2c0cec4a68cbf44115f92",
-  "title": "Wizdomiot[ABNORMAL]",
-  "artist": "ZUN remixed by LeaF",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "9a482e0b697042322bc7cad50fa93c5c",
-  "sha256": "ca278c2a78d117af3f0de784f1bceaf1c504ba110e80c510c660baa2a40f4419",
-  "title": "breathe [SP INSANE]",
-  "artist": "qfeileadh",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "8653c673887b575e9480d8956f40a38a",
-  "sha256": "ae94c0acb459fe92cd7f60a552079a74246b697df660d50f66dde4b771dd20d0",
-  "title": "eXtremer [super eXtreme]",
-  "artist": "Tiv / Illustration:TAMASABUROU",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "f26f2c8b3fda7112ca197fb01b56aafb",
-  "sha256": "f5837c1f755d7ccfb21144c8f1263161b23a3bda7804cefba0da61ff006fc95b",
-  "title": "electric butterfly -twilight-",
-  "artist": "養土卵 光 / 浜 柔好 / selene.",
   "level": "1 適正",
   "comment": "推定★5.0 / 現在:未プレイ",
   "url": ""
@@ -1305,82 +990,10 @@
   "url": ""
  },
  {
-  "md5": "3630d0ec582727bf9cf4c2fb025ccc85",
-  "sha256": "55bdc8356625f62c4fb9e4256ba8e5c09287f9239f91dfa8fbc7fd858b8d1a3f",
-  "title": "perfume of reunion [old's cool]",
-  "artist": "parakeet41/2",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "915bfe97b1884cbb37358f0409ea50e3",
-  "sha256": "e53fa5258805a72021cdd078ae3f4b5402aa4b4b7d11a71d4ebeb7dad6641dcc",
-  "title": "rainbow [私たちの幸せだった物語]",
-  "artist": "ああああ [Pattern : 幸せのセレンティア]",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "c9dd3025d7df7f8730201dc46051c32a",
-  "sha256": "89b50ec4137425da1f1a69643bf000f86a538d7fa7435e4837f9c2600bfa777b",
-  "title": "techいも [7K INSANE]",
-  "artist": "Du Vel Mat Te",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "0957a43c8b830d1930c29bee63fc1a14",
-  "sha256": "a54b6a8eb9339951f60353ca56b4ab20614e43f74787e07d511c308f8eb7a6c5",
-  "title": "u gotta party [Viva La Vida!]",
-  "artist": "天音 / BGA:Johnny",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "6be2b837d15a10983c6b26248a6b75a9",
-  "sha256": "2c0f4fecda9ff7e098c04400948cd4a772bcd0e6baee1856ede03aa2176ec5c2",
-  "title": "もぺもぺ [ZOI-SC]",
-  "artist": "LeaF",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "dce9793e55b5462723279b280cfb9fd7",
-  "sha256": "49d99b832f0924e5dd18be68fb5821018bc270baa50182bdc0ab64e25ccf6752",
-  "title": "アズール <ABNORMAL>",
-  "artist": "メスクラ (エヴァたん＆メコたん)",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "93dd848bebc1197dfa055784f244e81a",
   "sha256": "b41092511b8519f093e045d03cc40410c45458ca8fd1c3332a669edc38d9c002",
   "title": "ソラハナ [INSANE]",
   "artist": "Lian",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "f8ccfd0c9220a82acedb220481fc618f",
-  "sha256": "a265ac5c8af7e6107920912f05ef28c03da0a39fd355c4cf61aa95fbb8ef0baf",
-  "title": "ファクトフィクション",
-  "artist": "daiki* feat.重音テト",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "de40be2b4c0d069304e5dcde4a92358e",
-  "sha256": "1859223fc193276b4d68ff1d4b88e82581504cbf96e9e5883e272dad6fb74edf",
-  "title": "レシュノルティア[INSANE]",
-  "artist": "あとぅす feat.はらもりよしな",
   "level": "1 適正",
   "comment": "推定★5.0 / 現在:未プレイ",
   "url": ""
@@ -1395,46 +1008,10 @@
   "url": ""
  },
  {
-  "md5": "a4f3462a8d2404cb685daf81eb29ecc4",
-  "sha256": "c3bd31f93b0d70e02e9a3b19f3613cbae7fe7ea678221084f3d07f8a3c0bda78",
-  "title": "理想郷周遊記 [REVERIE]",
-  "artist": "Lanait",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "e599ee4bc40c5d950f6d0f82b88bfd2c",
   "sha256": "a63371cc72a90b5dd8a5b2aaad4808def7023ca3dafa2c5a1c08e5477ce72d73",
   "title": "繋いで！Miracle☆Wish [Miracle]",
   "artist": "nmk feat.かなえゆめ",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "fc393032e77d387d9aa5ef5ff8b52452",
-  "sha256": "69191b13356e10549e8abbf724d598e3e7a776c89bfed30f025d971314d26b5c",
-  "title": "翼の折れた天使たちのレクイエム †カタルシス†",
-  "artist": "Sakamiya feat.前野 mov:hx",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "b7387dc90a66b0d3dad3460eb3c70a9e",
-  "sha256": "e216b27d2228ce3c7ee1d40b4d04497424c7402a979aeca255eb257452041648",
-  "title": "蓄積×フラストレーション [交錯×アサーション]",
-  "artist": "q/stol ft. rebecca / obj:BAECON",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "b603ef4f751ad6c845fc6b296e545068",
-  "sha256": "56ceb8be4e30d6f0ec37921876c9a4588abe3e8eee09a534d87166819374e411",
-  "title": "薄雲 [7KEYS TRISTANOTHER]",
-  "artist": "薄荷堂 龍 / obj. Tristan97",
   "level": "1 適正",
   "comment": "推定★5.0 / 現在:未プレイ",
   "url": ""
@@ -1449,39 +1026,12 @@
   "url": ""
  },
  {
-  "md5": "bd86e260403822d6a0115e813136c533",
-  "sha256": "bd8911d06f83cc833d8121299b68f7bd64c302570aa086bd94c8dd13a98d514d",
-  "title": "虹夜パレッド -SP ANOTHER-",
-  "artist": "Is-m // あまね（COOL&CREATE）",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "12da4c3c45dae964ec16638cd3e6d5d7",
-  "sha256": "f968b2e8c1c9429bdd926d3267a1b7c5398671fb2d0c23cdc63a25695c88bbaf",
-  "title": "黄泉比良坂 [depravity]",
-  "artist": "-45 obj:でっていう99",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "b7c510d564e6abdc8fb3a0495663ce4a",
   "sha256": "aa7dd39c1a0dedca64d06ea6ed8676eec50c5b24b65773d2323e6ec14decfa33",
   "title": "ハニエルのうた [ZOI]",
   "artist": "sak feat.みゅい",
   "level": "1 適正",
   "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "241788343a4c27756ce12c8da82c757d",
-  "sha256": "fb843b6f6ca25c758eeaee7d3995f37c425e0f5e8e6b15544010187b0da405a9",
-  "title": "Best in Me [SP EX]",
-  "artist": "ADVANCE EVOLVE",
-  "level": "1 適正",
-  "comment": "推定★4.9 / 現在:未プレイ",
   "url": ""
  },
  {
@@ -1494,93 +1044,12 @@
   "url": ""
  },
  {
-  "md5": "0098e0bb3778912c57bd9fa8f4551437",
-  "sha256": "4195225c50517d53ab3b2d0a2c6a0af7406be5ea9447091cc2fe4aa2312db7fa",
-  "title": "Say A Vengeance [HARD]",
-  "artist": "ETIA. feat.Jenga/ 差分 赤い人",
-  "level": "1 適正",
-  "comment": "推定★4.9 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "ba3adb82d930f49620ed810cedd73eae",
-  "sha256": "86b83e8d020a6cc7fc837f667a39644f8f02f101d35bc4ed9af3bf2e680b1e9e",
-  "title": "小さなてのひら (Join Handz Remix) [SABOTHER]",
-  "artist": "くっちー/さ",
-  "level": "1 適正",
-  "comment": "推定★5.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "d6276412e050468e0ae681ba83a0fa3e",
-  "sha256": "58c1953dc3e8bf1adf5bdbd146507149b01e8443f552524073073d4cd686e0f8",
-  "title": "Schwerkraft [sagANOTHER]",
-  "artist": "ROKINA / obj:sagoo",
-  "level": "1 適正",
-  "comment": "推定★4.9 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "89db3567b8604113d4f144211ffe0727",
   "sha256": "2231b1dc99783589b92115784b212b71a548c473d48aafc28fb644cf606368f9",
   "title": "四葩 〜よひら〜[満開]",
   "artist": "うまるつふり",
   "level": "1 適正",
   "comment": "推定★4.9 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "55642440c263d85c5dcfedbb24109831",
-  "sha256": "9525352bc8ee65d7adc2db0328c98a2319b6bb48cfaa7b73db07cc05153b0d7e",
-  "title": "ステキナミライ (キラキラ)",
-  "artist": "カラフル・サウンズ・ポート",
-  "level": "1 適正",
-  "comment": "推定★4.9 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "f4b92daac0ae7c21878c3545077a164d",
-  "sha256": "c040e84925aee68c1f3bcdd810f7c3b33ed55a92efa44a087043ecc244b687e0",
-  "title": "Colorful Polytope [Cuboctahedron]",
-  "artist": "あさり",
-  "level": "1 適正",
-  "comment": "推定★4.8 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "33d862bae75c7dfd9004f3777deff093",
-  "sha256": "5ff0b0cbb0660a67298535ed0c58c5d8fe78258cea2e91c66233a20dada12f26",
-  "title": "Ad astra itur ≡☆ [INSANE]",
-  "artist": "Trina Lydia",
-  "level": "1 適正",
-  "comment": "推定★4.8 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "a38fcd8a5d6779fea4de309e8d613bd3",
-  "sha256": "1108f0286b36ad2856e60f44a458ef9ff21c1cb5eb8105eb1e4f243fb9f0f63a",
-  "title": "Saudade -nostalgia-",
-  "artist": "mocha / obj: Lennon",
-  "level": "1 適正",
-  "comment": "推定★4.8 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "6d521cd91cf2ebb4301031d690d1acb8",
-  "sha256": "4272d6fd8ae71bc02bd76905fb4dc6cc01858922a581ad29466913e8cbe8ddd5",
-  "title": "Fallen Sky [Maniac]",
-  "artist": "s1dou×Cutos feat.咲良ゆの obj:1008",
-  "level": "1 適正",
-  "comment": "推定★4.8 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "f47108c4a3706d42fb4d7d815848077c",
-  "sha256": "54e945f68f5a7500f6ecc74515ab11766c76aede35ff180d670640140df2603e",
-  "title": "ELECTRiCiTY [SCiNTiLLATiON]",
-  "artist": "NIKITA / misokabocha / obj:NASA",
-  "level": "1 適正",
-  "comment": "推定★4.8 / 現在:未プレイ",
   "url": ""
  },
  {
@@ -1602,145 +1071,10 @@
   "url": ""
  },
  {
-  "md5": "13af2107a63277e68e9b5926ec92ce26",
-  "sha256": "59b824e94184c3e3f9f0eeba1dec627ea16a6425d985c3bc42f81c183123a551",
-  "title": "BIG LOVE [Z_style]",
-  "artist": "Alkome",
-  "level": "1 適正",
-  "comment": "推定★4.8 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "0b1582496c59b4a97f44a599ff900b51",
-  "sha256": "d87984341785e68b3e9e3343a9ab5b2d1ad2857081b0791a6b59ab927ba54a5e",
-  "title": "Air",
-  "artist": "SHIKI / 74",
-  "level": "1 適正",
-  "comment": "推定★5.2 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "1792998f6e8ac305434b9528f8d72920",
-  "sha256": "a63419864b4cd4c1bd15cea1549447ef2ee87a8a7c4705178aed7daa9baacad2",
-  "title": "take me to the moon [T]",
-  "artist": "uma feat. ましろ /obj.Fluchpuppe",
-  "level": "1 適正",
-  "comment": "推定★5.2 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "94eb782631ae8a42c1ac9bf0ce405fa8",
-  "sha256": "ff911a33b240b78f688fd9db91b315790f0a38275f6df90b926033863f25d777",
-  "title": "Static Noises (SP BITTER)",
-  "artist": "syzfonics / Lime",
-  "level": "1 適正",
-  "comment": "推定★4.7 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "663c0b074edce0577734076898b6b4b9",
-  "sha256": "2192a307ec96b786b9ca33ec281b35fd3fc5af95c7a8c5bfbf0ef1c72e6843b6",
-  "title": "白昼無 [ANOTHER]",
-  "artist": "女川傘 × etowa feat.記憶に残る",
-  "level": "1 適正",
-  "comment": "推定★5.3 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "f7e5e1f84f704d5abf8eb4f6bfffc880",
-  "sha256": "b2fc4329bb28ca271c7a70a556b84675f86a34bccbd4dadd01430bfed6ffaf53",
-  "title": "THEY'RE COMING!! #ムズイ！！",
-  "artist": "ですワ",
-  "level": "1 適正",
-  "comment": "推定★4.7 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "7b5c05702b6d3ec6ab807ff040e5b5a6",
-  "sha256": "0759ae06e09f29f108ba7de55fca5f43377f8d860e5993e7075c0c9b3c21dab0",
-  "title": "ARC DiSCHARGeR [INSANE]",
-  "artist": "hard",
-  "level": "1 適正",
-  "comment": "推定★4.7 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "02d946340db4001ec78b1e6b9af3a388",
-  "sha256": "3862a984f0a342394d0f62d85fb50a6cc1a327ee60f86017ff6e91c3f0fd34c6",
-  "title": "Destr0yer -Hope-",
-  "artist": "削除 feat. Nikki Simmons / obj:七海千秋",
-  "level": "1 適正",
-  "comment": "推定★4.7 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "cb5755b7c4795004051db6e6e2cca2c9",
-  "sha256": "abda6e67ca78771e8a5d35b053da9f5f9c6febd80a0b7e5f336c34f1a7cb7faa",
-  "title": "ELECTRiCiTY [音楽の世界]",
-  "artist": "NIKITA / misokabocha",
-  "level": "1 適正",
-  "comment": "推定★4.7 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "ec5c3ead989b5c4566dde13d913eb076",
-  "sha256": "79f63775f7e248589baf346bdc2b4d233c20bf8e7d482792259f988ecfe353d3",
-  "title": "Happy Blazing Summer!!! [INSANE]",
-  "artist": "kooridori obj.rat BGA:SELDO",
-  "level": "1 適正",
-  "comment": "推定★4.7 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "30d1dfda3ddf0d73d93fe25dd1614ba5",
-  "sha256": "32f52653acaddd63ef8b1dd130f47f895a4445ccc32760b9c08223f58fe7fab7",
-  "title": "Ophelia[SEIRYU Easy]",
-  "artist": "Lime obj:ξ青龍ξ",
-  "level": "1 適正",
-  "comment": "推定★4.7 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "31ee4525e55a413491e6c9df2144d385",
-  "sha256": "de878dd03e2d2e61f64e442efc597da9073d526f03cd01c45cee099a49479d12",
-  "title": "ROTTELER'S GOURMET RACE [COURSE 2 : 7KEYS ANOTHER]",
-  "artist": "AOiRO_Manbow",
-  "level": "1 適正",
-  "comment": "推定★4.7 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "9ce00182078600ac9cc8b2460e4f7761",
-  "sha256": "59f3222a2ed93dbb2b38fa1c8d37a0b0677add70b70acca56c469dd89f48e7bf",
-  "title": "Rainbow Night Party [Arcoiris]",
-  "artist": "Yu^ta (movie: tolz)",
-  "level": "1 適正",
-  "comment": "推定★4.7 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "017007e993124dda9011748aeb25619e",
   "sha256": "027bf2438fb9aa68ee982a869d0735b3284d3840edb56c04d42ddd2656ee10db",
   "title": "STAGER[SS]",
   "artist": "Ras / obj:tzv",
-  "level": "1 適正",
-  "comment": "推定★4.7 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "f73076c64400c0571e1d4440c1122821",
-  "sha256": "d76f2ad9bfabb07e7016bd82b74d1233faae3190b39c3c5b79609a361a407f09",
-  "title": "S≠M [SP BUNNY EXTINCTION]",
-  "artist": "Genius442",
-  "level": "1 適正",
-  "comment": "推定★4.7 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "677d9f69a00c26722f978deb18205e7d",
-  "sha256": "8eed0d38ab1f3ffeb425fb99b10a3b8566e6657233c85bef3ae8cbd234520747",
-  "title": "Wu Dao Hongye [ANOTHER]",
-  "artist": "ETIA.",
   "level": "1 適正",
   "comment": "推定★4.7 / 現在:未プレイ",
   "url": ""
@@ -1755,48 +1089,714 @@
   "url": ""
  },
  {
-  "md5": "bae9f5ef9e20eef5ade4d781778545cd",
-  "sha256": "e030df1c5c9760baa137215cc33df3b92523311bd3130e526c42c493c80bfb41",
-  "title": "squartatrice [おいっす]",
-  "artist": "美樹さやか vs. 美樹さやか (fw. 美樹さやか)",
+  "md5": "a6a8ad338c49404c540238010a4f2770",
+  "sha256": "4799c2a10f726b6be587561deb96948995e60d69c5fe3ffa6cadabfaab7983c2",
+  "title": "東風谷早苗が悲しい顔をする理由。 [ZOI]",
+  "artist": "nmk feat.かなえゆめ",
   "level": "1 適正",
   "comment": "推定★4.7 / 現在:未プレイ",
   "url": ""
  },
  {
-  "md5": "3f9a437c420c65e70ae2049bcc0f1eb1",
-  "sha256": "b84fa47a07c258f7c731f2ad3d90d4659a8fc86e15acb387bd1bdc29c573dd74",
-  "title": "unripe [SP INSANE]",
-  "artist": "YuKa feat.宮舞モカ",
+  "md5": "6fd0dde01dffac1875f9b0999273e568",
+  "sha256": "65738fd4939b39f3468b41b12186a7240379d7099ff8412cb135710683ce267e",
+  "title": "永劫の沙漏 -Permanent-",
+  "artist": "ATEMAK",
   "level": "1 適正",
   "comment": "推定★4.7 / 現在:未プレイ",
   "url": ""
  },
  {
-  "md5": "a7a7c1b1bb2cb37e897a08c38b51689b",
-  "sha256": "d0dafe56bcdcc5f66f93a4132ee57ad55d26fea9443b460be3238aae8bd50752",
-  "title": "キミとボクへの葬送歌 [A-2]",
-  "artist": "ROKINA",
+  "md5": "31fec89a397e270f1540fe2a160c01b4",
+  "sha256": "396452db616559232c630878c3bbe1d88b2063969cfcab442a105ad96ec387d0",
+  "title": "硬核機動 [7KEYS-ANOTHER]",
+  "artist": "しらいし",
   "level": "1 適正",
   "comment": "推定★4.7 / 現在:未プレイ",
   "url": ""
  },
  {
-  "md5": "3bc38a1fa6c84ff806dd35e02da7b129",
-  "sha256": "b2ec833d84d667a709ec921b638bd75e71c7857d7ccf807279e5a036b76a5733",
-  "title": "ダークサンバランド[Dark Another]",
-  "artist": "ダークサンバマスター佐藤 -SATOH-",
+  "md5": "3667b70f9c6608218ed4ba2a972bd748",
+  "sha256": "55fa889756b91b28579255b30706445ae8237d09c8f001658c4fe68c390e8b67",
+  "title": "運命論",
+  "artist": "ルゼ ☆ えみゅう。 ☆ 石王マサト",
   "level": "1 適正",
   "comment": "推定★4.7 / 現在:未プレイ",
   "url": ""
  },
  {
-  "md5": "2516ca1964a70d9f58c82bd94ae2c0f9",
-  "sha256": "b484b7ad7e876a763c532f230e1988c55fef630b178ab0768f88c3f3c0806f0b",
-  "title": "推しの子はビスクドール [推しの譜面はビタテドール]",
-  "artist": "yassu",
+  "md5": "0b550b04b71ab31190394d3013920403",
+  "sha256": "27ee88ff6b09f5a27c28d86975892a28cf71fb363cf254e4abfda054a8c6a797",
+  "title": "Echoes of You [SP INSANE]",
+  "artist": "anco / Illust: かいネコ Obj: Mr.Faine",
+  "level": "1 適正",
+  "comment": "推定★5.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "b590372b98e07f4d9f8b1015ff1bcdf8",
+  "sha256": "5beeb925fd6999a1f0704b9b533ba5ac9f567d1f6c4f4d457b2014a83e17bc34",
+  "title": "VALLISTA",
+  "artist": "削除 / Mentalstock",
   "level": "1 適正",
   "comment": "推定★4.7 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "599053a56ee899f9a1a3b00931b3bf33",
+  "sha256": "106540ba568118b3b903e64135e90bac14aa877709ab3218f8f94078a16e4b5b",
+  "title": "Scaffold [ZOI]",
+  "artist": "ETIA.",
+  "level": "1 適正",
+  "comment": "推定★5.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "b656db5f627112967adb999968591435",
+  "sha256": "bdbd7ddd67706a9683d05f0ef6af207253ba250e5a2c662dfb63a089fdad26a3",
+  "title": "ただいま、Bar“BOOMY” [Cocktail]",
+  "artist": "dawn-system",
+  "level": "1 適正",
+  "comment": "推定★5.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "85c0986764c694d970873d72d028dfda",
+  "sha256": "646267e1678bc8e09cb95dc8a193017d53f8b5d850eb6b3f9d6176e2137715e3",
+  "title": "CLOUDY PARK [Crepuscular Ray]",
+  "artist": "Yu^ta",
+  "level": "1 適正",
+  "comment": "推定★5.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "012acdf138ea86da12cb86f95d8735f5",
+  "sha256": "85e704931965be0fc09ec3e17307f283e46a177bdaeb68e4cfa75e1394938045",
+  "title": "fancy bus [W]",
+  "artist": "First Class obj. w",
+  "level": "1 適正",
+  "comment": "推定★5.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "8946b4a72a06f08f3f692da8fcfb8bf2",
+  "sha256": "354924ae83673e10c6a238a2fd5e03df35b19099dabbde59a2807395e0a5500c",
+  "title": "Grape Garden [Hi-Jump]",
+  "artist": "BMS:9-zen obj:Lorse",
+  "level": "1 適正",
+  "comment": "推定★5.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "1e0a9c6a92f1a553569956645ed25996",
+  "sha256": "6866e5e66adec8c5e323579c96f9c86b77e9f2de150d2986aa1948dfd4f59987",
+  "title": "蓄積×フラストレーション(get out my sight!)",
+  "artist": "q/stol ft. rebecca obj.notebook",
+  "level": "1 適正",
+  "comment": "推定★5.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "e79cb340df2fa0e23099f4020a3ccd3d",
+  "sha256": "ac75d41182446963c553f3039fb1316c36635892cb31bf616ba5efef4353ad9d",
+  "title": "ハルシネーション",
+  "artist": "Ym1024 feat. ひなたゆかり/ obj.XYZ",
+  "level": "1 適正",
+  "comment": "推定★4.6 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "d37eff1e09473a8e6cc646de24cae537",
+  "sha256": "8b918b52e1b41ab3ccb56eee3b20faa61d718cdf1fd86ca13b43b967ec65c3b4",
+  "title": "Halcyon [Jade]",
+  "artist": "xi obj:42",
+  "level": "1 適正",
+  "comment": "推定★5.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "8e0733ef8b67060bbbfa42bf48ea520b",
+  "sha256": "7f0e7212dab44a3c7fac2840a92a06087b46ddd72906c9910e106dc25038a445",
+  "title": "KRAKEN -morither-",
+  "artist": "HEXAHEDRA / obj morio",
+  "level": "1 適正",
+  "comment": "推定★4.6 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "50ef56c372aa60086f1e134b0a811128",
+  "sha256": "19f7e4043fc2d542919a1313a54bc4e973d15868b1bec5379135719e8d008a51",
+  "title": "Central GRAY [Kuuther]",
+  "artist": "P.E. / obj:kuu",
+  "level": "1 適正",
+  "comment": "推定★5.4 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "3530f52f62545d8405f062966270e0ca",
+  "sha256": "2793b8a432efd27c9c0a678e510be2710383d9755bcdd897e8ca9ace1e72320c",
+  "title": "Forceful Beat [B]",
+  "artist": "keyc",
+  "level": "1 適正",
+  "comment": "推定★5.4 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "dcbfe6891ef8e9405f49f563d4c99c58",
+  "sha256": "99415f95dc5b2b8faf7d7515607f9ffb25701533615faf81ffe9fc137bb411c4",
+  "title": "Laplace -maniac7-",
+  "artist": "削除 / 140 / BANZAI",
+  "level": "1 適正",
+  "comment": "推定★5.4 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "8c9265b714211b1fba736be4fd051b73",
+  "sha256": "98169c066eaa3164fb20297a2fd4a01828d420917c374563269876f4203e477d",
+  "title": "Abendo [ZOI]",
+  "artist": "r",
+  "level": "1 適正",
+  "comment": "推定★4.6 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "c427053099f0b8b034be9361f46e7898",
+  "sha256": "bac706372fbb780eee5dcd54e9b9b92d132abfea8e7a03c5d37bbc2ab15ec8d2",
+  "title": "秋麗、月夜の鴉ときびだんご [和菓子盛り合わせ]",
+  "artist": "鈎兎(KagiUsagi)",
+  "level": "1 適正",
+  "comment": "推定★4.6 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "354fde4fd39f40af7760a9284995e2cc",
+  "sha256": "a8d8ecff430af467b4fa8988e335b7980add1a72db67352a21484f7cb869e429",
+  "title": "Argentite [M1NG]",
+  "artist": "REVLIS",
+  "level": "1 適正",
+  "comment": "推定★5.4 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "fcf21b9ada342d84f8c3ca752188035e",
+  "sha256": "e488a57a7d4edb08178de6a5756d4a39b29b30a0996b4f40407d756fb9e98c65",
+  "title": "千年女王[Normal]",
+  "artist": "しらいし",
+  "level": "1 適正",
+  "comment": "推定★5.4 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "35b9f5db2b597809a8dc70374bd9b2d5",
+  "sha256": "16933882acfbd39b3c7c6f37b7d33a01f3f9975f3683545122dd7e11d997d2dc",
+  "title": "Journey into the Unicorn Forest[ANOTHER+]",
+  "artist": "Limstella",
+  "level": "1 適正",
+  "comment": "推定★5.4 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "0b528db561febe5d776f53fe6f75a2ff",
+  "sha256": "ff5292f70e53bbe28ffdf640ba310034f1758fcd6eaaaa03eb08aa720408a92c",
+  "title": "Memoria -Recollection-",
+  "artist": "nmk feat.かなえゆめ BGA:ぐやもこたん",
+  "level": "1 適正",
+  "comment": "推定★4.5 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "97bedd28e6d96c43925c8e3d4788f9b9",
+  "sha256": "826b1079d334d850c8324a34486c3007a0c0e6155ae86f7f193f3b831f767042",
+  "title": "ロリキート[ロリ]",
+  "artist": "黄泉路テヂーモ / 出前×篠乃ちよ / A",
+  "level": "1 適正",
+  "comment": "推定★4.5 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "f4fd9980f358e32e461b7811ee297245",
+  "sha256": "b362c5f132f7448e36c172fac00dfc4078960d85dc53ae2ba332f8e5028a3af5",
+  "title": "synodion [SP BLACK ANOTHER]",
+  "artist": "吟世かいな",
+  "level": "1 適正",
+  "comment": "推定★5.4 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "dcd5f2f48648d5c6a7336c84c45c36ea",
+  "sha256": "c6dab8d3e8794f063cac4d02eda82e1e782c5eb9f11ee1a4f0c6c74ff824b417",
+  "title": "Thaumaturgy [Birther]",
+  "artist": "qfeileadh as xuxuezique",
+  "level": "1 適正",
+  "comment": "推定★4.5 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "c640d13b90a2021827d82ebd0729269b",
+  "sha256": "d6bd7229ed156f633d38a39331b17a8ff521c09d75f0a12d87401aee97ca47d4",
+  "title": "sincere smile [meowther]",
+  "artist": "knot",
+  "level": "1 適正",
+  "comment": "推定★5.4 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "8453ec16ff0f53b55ee907f806bc4687",
+  "sha256": "e80c4b97f02e954b1f49bbed32a5327abde77bf04406869871c1af6dc52838f7",
+  "title": "花一匁 [SP INSANE]",
+  "artist": "utzbo × etowa feat.mihira",
+  "level": "1 適正",
+  "comment": "推定★4.5 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "0c1215e9f8941c19a36991ab7ecae701",
+  "sha256": "88d6f97597783e5112385284f27f81f0f526230f88733b4c5b08dc1e11130c2f",
+  "title": "Once in my life [HEART]",
+  "artist": "Manaka Takane feat.Nananao",
+  "level": "1 適正",
+  "comment": "推定★5.5 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "1e69627c0ca4628b67f731bc36423875",
+  "sha256": "9b5a6d65b58deeafc9332d23f90828f1895c3ee90b4c30c4fb9d99d9bf339377",
+  "title": "Air -MANIAQ-",
+  "artist": "SHIKI / black train",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "0d9b947978bed9d11f44521573c86de8",
+  "sha256": "d628de228dd3bd3290c0ee13e7bb8c629819d06d815bba2931197df6ca11fc84",
+  "title": "Alastor [End]",
+  "artist": "鳩 / obj. AXION",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "7300591ce85f888fbefe6984dc4938c3",
+  "sha256": "543d0baddadff98e7cf8d4f418c9a9a118dbd4b77626a6e7f7dd73efb5757a63",
+  "title": "Black Lair[INSANE]",
+  "artist": "削除 feat. void / 浪漫映像制作倶楽部 / obj : xi",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "b1a7363b6d88d77bb2febc95bdc58390",
+  "sha256": "32e83a4667abab22e5564dc239263ee302019ea7d5dc28c141f06b221802b505",
+  "title": "CELESTITE [INSANE]",
+  "artist": "Delta",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "b34c6c3d5616e64a352f5c95ebc5b1f9",
+  "sha256": "0fe591c7351eb53ce491dbffd4e6a72c78a8b7af849cd9c6743604d305dba6c7",
+  "title": "FRANTIC☆ARCADE [otogamER]",
+  "artist": "DJ PrimeMIX/obj_jakko",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "ec83546f7399d6230807a7bc66d0ac66",
+  "sha256": "0796cce870346537f8784e251e18684121af418857937e49d72ef00ebc4cb1d9",
+  "title": "G e n g a o z o _ A F O",
+  "artist": "455 / rio / black train",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "aeb2dd0707f26b1a61f6874bfd99e804",
+  "sha256": "bfe285521acd31700ffaf573a256eea3dc8b5b5c0ba974d0c44db816641ea91e",
+  "title": "G e n g a o z o _ E X",
+  "artist": "455 / rio",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "fcfb1f5c4f41de1c401e6edd9e1841cb",
+  "sha256": "c85542e8cf4405f4723baf022db9b1bcbe1ab7f05ff774b9687945b5b2019fbb",
+  "title": "GOODMEN [踏十里駅から徒歩10分]",
+  "artist": "EBIMAYO / obj. B_K",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "d70b69449d39959609c20cc95230ff20",
+  "sha256": "eb1e9d75f8218fd5347ca0b89f353b49ec66162891694577ffdba9b4d31bafb5",
+  "title": "HAELEQUIN [EX]",
+  "artist": "orangentle / deadblue238 / Note:薄杏",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "151c0d2bb94ab56dfb753410ae70598e",
+  "sha256": "bbba4c5a3c53555518222ed79101069a5eab2e2653f3cee2a51632856c73fcee",
+  "title": "Her Majesty [Another+]",
+  "artist": "naotyu- / obj:Risky*",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "425e92c471171139ca49b05bd60ca5a9",
+  "sha256": "591ee533fd6f3617cbaeba1d4f553e02b6f64a227f39275843410317c4aa93d6",
+  "title": "JUMMER (HARD+)",
+  "artist": "momo★yama　　(BGA:アカツキユウ) obj:LAPIS",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "447a0f246986d7173bec5392e63207f8",
+  "sha256": "0875866b81387fa6354e378d8341a56d2e97a688c7fe8f2bd3a88fa3ded47cb7",
+  "title": "KISS CANDY FLAVOR[HARDEST]",
+  "artist": "カラフル・サウンズ・ポート/差分　赤い人",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "ad53eb592cefab1c484b4c8ef2433d27",
+  "sha256": "8df23ba96fd1c1bcea568ad87b8a1f20853ca9e6d0bbbaa12b215dcde54e44d4",
+  "title": "Last! Least! Regrets!! (AFOTHER)",
+  "artist": "beatMARIO / tomsfir / black train",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "ff9466e1b9fe2f8f703ab33f80c4803d",
+  "sha256": "9b2b31ea12f494162dcbb4cbe5ddef5fc5d88acef5724c862ed6f75bd0d2cdbf",
+  "title": "LivedaM(imagination)",
+  "artist": "kurenaissance/obj:颯 vs C4",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "fb05cc2e1da34361d75d001590360667",
+  "sha256": "b20ca9d45bc7f4559109212720196c182911eff74976768c05a912c866d88a9c",
+  "title": "Master of GENOCIDE[ANOTHER7]",
+  "artist": "yukitani feat. DJ YKTN and DJ UMA",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "79e79237a4aabd8d47d44ab85af98fb2",
+  "sha256": "adfccf47b81c8c4222f5747de2b822d8be26091fc31dfb0c6163092157ba39f1",
+  "title": "Neural Network [Append]",
+  "artist": "Yu^ta w. Satoguchi Yu / obj:Azel",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "4aba61fa46780f110362e11d076807c1",
+  "sha256": "a9db19438b99f3c1b48c2e9f3694d9b4b64d75b755cdf67ff0e7fc42e435a68a",
+  "title": "Odin[Black_Another]",
+  "artist": "しらいし",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "d3991e330fae2d3ed978464312112569",
+  "sha256": "71f4ee7ffb0e3324bef2e2a09db8f042dab64b53c4c5f31c232afff64c14a203",
+  "title": "Operation_ALTAIR [CodeName-V.E.G.A.]",
+  "artist": "kinaphar vs dim. / obj:Lennon",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "ac0cb26f83c0301a63d515afa2c15aa2",
+  "sha256": "f2c7a3f38133de0ab8327e4f3adbc3d365c96a6b912ba5d0aad8dce849ebf4a9",
+  "title": "SYNCLiNC [SP INSANE]",
+  "artist": "Reku Mochizuki",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "8faa0fc06a989fdb3f153e38ac7efddd",
+  "sha256": "162ce72ff89213cf87057b734b4b376589b8427865e1ed740161950f0227c0d4",
+  "title": "Strahv -Encore-",
+  "artist": "Feryquitous",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "40ce36b144f2274fdefe82edcb68aaf4",
+  "sha256": "3ba971139b48395096838e37244301fd44bfcf709f285f1564bbe672ed9c030b",
+  "title": "THE ONE [EX]",
+  "artist": "ueotan / Photonskyto / Note:薄杏",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "2d4c2770b3a9e63e86bbe978ea968a3f",
+  "sha256": "6a5c4e60b999149256513314c2a4967da0f911a2be5b9cd90441ef3ec892fa98",
+  "title": "The Panorama[EX]",
+  "artist": "Junk/さ",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "c07d08f3140366b0951b8528cee97e8d",
+  "sha256": "510e311ae43ad3ca1d6687378dccc747af795146199096f94a08e5ead62cd73a",
+  "title": "We are the xxxx[Shelther]",
+  "artist": "ikaruga_nex feat. Salita / obj:shelther",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "8696632a6260cac1ee2d2ef94e23c762",
+  "sha256": "2c300a32f5db8b88af4b2cfbd5b8c85885e25cb9902172753fa55b1945595a98",
+  "title": "Xecus [Maniac]",
+  "artist": "SHIKI/fity / obj:A-zert",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "6be2b837d15a10983c6b26248a6b75a9",
+  "sha256": "2c0f4fecda9ff7e098c04400948cd4a772bcd0e6baee1856ede03aa2176ec5c2",
+  "title": "もぺもぺ [ZOI-SC]",
+  "artist": "LeaF",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "de32b7a4c93d8e144468360f292bfa19",
+  "sha256": "00cc3ce9a3193d244ed60028ab39d685a0288fa7dbe6ee8844c98e419f917d5b",
+  "title": "アズール リミックス -damepo7-",
+  "artist": "メスクラ (エヴァたん＆メコたん) / obj:midori",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "9d50bbfc4adff7faef7f86b8e731b185",
+  "sha256": "6e9c809f8e96aa9f9df0e5b3a582ec35dd8f2d9f75c6d647b3bd4175af9b6409",
+  "title": "カラフル・サウンズ・カッター [Colorful]",
+  "artist": "カラフル・サウンズ・ポート",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "235a67455f943d4d5f6adbd40dba8568",
+  "sha256": "01edb66f8d6892af831b07618db5c502b1613f7c1b0892280c22852a980263c5",
+  "title": "カリオストロの穿孔 [Key]",
+  "artist": "隣の庭は青い(庭師+Aoi)",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "7c69451a4164a960f34406001c08d83c",
+  "sha256": "ec96532e6576c3fdb40f9c1118d2ef14f5689a109e239230a82d992c55f68ed8",
+  "title": "世界殺戮ブラッドローズ [ROSEBATTLER]",
+  "artist": "LiA obj:ラピス",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "cd2ec8fad5363e2b8a58e13e47992759",
+  "sha256": "63c7454e58566b90a434f5b4d76f80ba3dcef69ee9012d61e62190da5f4b5a5c",
+  "title": "亡き皇女の為のセプテット [BEGINNER]",
+  "artist": "チャチャ/zun/y",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "f4f06e45e09b5aa2e7907619d3be6311",
+  "sha256": "4f61bac0da894c8549cb5559bb73ad7254d0459223cfb65ada282fd5d955daf4",
+  "title": "天 -Apocalypse-",
+  "artist": "Aglaia(Re:gats& vs. Nego_tiator) BGA:Fiz / obj:LAPIS + B_K",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "5a40b21fe42ee18317d36dfc1aa860e8",
+  "sha256": "922bd3d0b85040e49df2a0d60aab9aaf791c213a3b3f6ea82335e6284b85e7a7",
+  "title": "宇宙のMI'Sキッチン [EX7]",
+  "artist": "ねこみりん feat.みゆ/さ",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "e950a7d9e069faf884757a8f141d6f4b",
+  "sha256": "2b3a661d1fbeec0259785e1ca35caf729b0572df383dae17b0f3891810c12676",
+  "title": "年中夢中な好奇心[ExHard]",
+  "artist": "er / obj.Ap",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "6598afc64d626f7efb90ef6a6d940823",
+  "sha256": "68190423c80c786ac084f2ef426175faa4e73c36029ef966cee8334f5d63b258",
+  "title": "白の魔法の光",
+  "artist": "こどものなみだ",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "c27de5c753fcd90b1d471f589e027399",
+  "sha256": "d3e5876335721901b6875ff37bc9cec186431a268186f1450c11fbcc6350ea12",
+  "title": "織姫 -VEGA-",
+  "artist": "DJ TAKUAN 及び 佐倉アヤキ 　及　び obj:BAECON",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "aa06a78f286d7bf6ab6e7bb01c5be95f",
+  "sha256": "87c6dfc406bad9ddee1da02e54f3098050800f4d364d7d98556423b9d10e3409",
+  "title": "道しるべ -Lunatic-",
+  "artist": "pastel white/Liz...",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "12da4c3c45dae964ec16638cd3e6d5d7",
+  "sha256": "f968b2e8c1c9429bdd926d3267a1b7c5398671fb2d0c23cdc63a25695c88bbaf",
+  "title": "黄泉比良坂 [depravity]",
+  "artist": "-45 obj:でっていう99",
+  "level": "1 適正",
+  "comment": "推定★5.0 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "aba9430098c8001fdb03352473d4f44c",
+  "sha256": "11f786da32e1f134bc2f848355e2e6658bb0a4dabcaa588aabab26118ccf95bf",
+  "title": "少女監獄ヴァンパイアフィリア -ANOTHER-",
+  "artist": "LiA",
+  "level": "1 適正",
+  "comment": "推定★4.8 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "8d6cb28cd80ab924c41f5141ed852326",
+  "sha256": "75fe46e735ff45f9c4158af248e41dd5fdd309aa59ee9f3868056829151168ab",
+  "title": "To the restored sunflower garden [White Another]",
+  "artist": "shimizushi",
+  "level": "1 適正",
+  "comment": "推定★5.2 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "5c638d05e1d19a318eb3a06aee5fa693",
+  "sha256": "c23052808f56e104d543e529ef0276212740f46fc11871822df7525124d94edc",
+  "title": "Agito [ENT+]",
+  "artist": "polycube × 鑓田(alpha complex)",
+  "level": "1 適正",
+  "comment": "推定★5.2 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "6334415043e69d0eb5afc18da3aab1a4",
+  "sha256": "25dd2511d5c2fe349d359f49174203ee74eef8bbc96b1b79e9d9cc0472f84478",
+  "title": "GLITCH SWITCH [SP INSANE]",
+  "artist": "GRASSEZ",
+  "level": "1 適正",
+  "comment": "推定★4.7 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "0fcca00f177808e921078208e4a94527",
+  "sha256": "84e81c4286edeaf9b917176d8c752eb12242832f16870fd1a94d8cf98ad9bc98",
+  "title": "EOS [女神]",
+  "artist": "ginkiha / obj : Lampades",
+  "level": "1 適正",
+  "comment": "推定★4.7 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "f3e519e5fb9d1109727a9a0393609f29",
+  "sha256": "0a5040e1cb9ada2d411a3270c230c59cc59967f9853a2ceaef7bb5471b656d7d",
+  "title": "GOODRUSH [I]",
+  "artist": "EBIMAYO",
+  "level": "1 適正",
+  "comment": "推定★4.7 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "ac5182a53160b51d3060b239c2fba341",
+  "sha256": "b0a74d76b9dbda96831db87e05a0bd1492980c060cf29f5d6511f7947022fe73",
+  "title": "写儀の少女Lix [ZOI]",
+  "artist": "Se-U-Ra",
+  "level": "1 適正",
+  "comment": "推定★5.3 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "9a50774c08d159c7732a15b1a1b03ecd",
+  "sha256": "9d2efe8b4a1dc8897c712d32a45650469f6876174ed3c0ef1f9fd0feff588257",
+  "title": "Astraia[Another]",
+  "artist": "Azel",
+  "level": "1 適正",
+  "comment": "推定★5.3 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "bb03dbe967d34b7b32e0d738919c268e",
+  "sha256": "a1ad561cff47c51792d5cb93ef0111cf056bc85bbe1610c5eb8e620017d1dc5d",
+  "title": "Out of the System [reasonable]",
+  "artist": "TK pattern for some reason",
+  "level": "1 適正",
+  "comment": "推定★4.7 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "03ac01b17fd717e0495ebae03e1031df",
+  "sha256": "328189ebc12271a32525a68dff0371257e2c6fffba9fb67e9eaaa52a7e2c1268",
+  "title": "First Creation [ANOTHER]",
+  "artist": "るるりえーる",
+  "level": "1 適正",
+  "comment": "推定★4.6 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "afadaff138a89eaccefe71b4c94a6dc2",
+  "sha256": "8c5a509cf77f7d9cd4f1700fd34421d2e5476240efa0310c877517d58c5c21b7",
+  "title": "Turndup[Refrain]",
+  "artist": "Iriss-Frantzz / obj:みっと",
+  "level": "1 適正",
+  "comment": "推定★4.6 / 現在:FAILED",
+  "url": ""
+ },
+ {
+  "md5": "5d5e7c9bda03f1975dbb9a67e5328c74",
+  "sha256": "1c249eb71c570f14ff5c6f9450a974b155bfd96dcd03dc573d5a22fb43cb8d8c",
+  "title": "Grievous Fate[ANOTHER]",
+  "artist": "69 de 74",
+  "level": "1 適正",
+  "comment": "推定★5.4 / 現在:FAILED",
   "url": ""
  },
  {
@@ -1804,15 +1804,6 @@
   "sha256": "fce4e22fd51d455bcb7a6307af2cd4f5c718d69ea6d7889d44437000a05f2b76",
   "title": "XeL;sior [SP ANOTHER]",
   "artist": "Her Boundary. (izum0 + 白羽)",
-  "level": "2 挑戦",
-  "comment": "推定★5.5 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "03697017b9bf5595be5e6fbb5fd1d76b",
-  "sha256": "9b84656290732461f9539a43d0e29e4830c0de34cacbda5563e964d2130e2224",
-  "title": "Spiral Beauty Salon",
-  "artist": "xenothium",
   "level": "2 挑戦",
   "comment": "推定★5.5 / 現在:未プレイ",
   "url": ""
@@ -1854,28 +1845,10 @@
   "url": ""
  },
  {
-  "md5": "62e5bcbe819491ecd7cc559a108af54d",
-  "sha256": "6abb18731c43017b18796ee4aaf6f33c7b945f5c9b11497c46473b673b395d93",
-  "title": "Absurd Gaff [Another-]",
-  "artist": "siromaru / Mentalstock",
-  "level": "2 挑戦",
-  "comment": "推定★5.6 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "cbd93fbc5c7272714e90bb46f82ee575",
   "sha256": "65a60ad48f0ec63e73249ef2cd23505411a4eaec9ae01647fc90af3ec98b9eec",
   "title": "白き星姫-Принцесса белая звезда-[декабристов]",
   "artist": "おみー / obj:椎葉紬",
-  "level": "2 挑戦",
-  "comment": "推定★5.6 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "b8bf6163d5c4454ada801c972e95a414",
-  "sha256": "81ec4cf6132dcf129bf8292e547456185fa5c815958996d5329f837592616e23",
-  "title": "Cong＊Chu＊Jelly [SP INSANE]",
-  "artist": "otoshi.b × みゅい × はしたかさん × BAECON",
   "level": "2 挑戦",
   "comment": "推定★5.6 / 現在:未プレイ",
   "url": ""
@@ -2101,24 +2074,6 @@
   "sha256": "af558b2b8f5cfd6d1121d48c57ca7b8aeaa76c07b74bf9ddc7644ecf8adad5e2",
   "title": "YAKUI [ANOTHER]",
   "artist": "はがね bgi.ばんぶー obj.はがね",
-  "level": "2 挑戦",
-  "comment": "推定★5.8 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "23d3c657183ad07c9d4bcd0d95406b92",
-  "sha256": "7cd433e77219f4fd0d985ca2b1b2068afb83950d8546d41a57235e8005b555ab",
-  "title": "aliceblue (Radio Edit) (SP ALTHER)",
-  "artist": "syatten / air / obj:Alma",
-  "level": "2 挑戦",
-  "comment": "推定★5.8 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "94b3438ff51cc82cf5fc57ff4afe0690",
-  "sha256": "6a3c97d2bd30101d254df221a10a2774f9bd626241757d57310cb3af811cd580",
-  "title": "rainbow [Prismatic Melodies]",
-  "artist": "ああああ [Lyrics：あゆむ]  [Vocal：seaside-metro]  [BGA：TOYCAT]  [obj：BAECON]",
   "level": "2 挑戦",
   "comment": "推定★5.8 / 現在:未プレイ",
   "url": ""
@@ -2376,15 +2331,6 @@
   "url": ""
  },
  {
-  "md5": "ecdc82b1ea1c53ddc38845206a9e703d",
-  "sha256": "a179c03c57b57fa01556cc98cf8564440efe63f4a68a129313776a3c6a6e6894",
-  "title": "SEPIA -AFOTHER-",
-  "artist": "SHIKI/-45 / black train",
-  "level": "2 挑戦",
-  "comment": "推定★6.0 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "19fbf62d711282d81208f97f7135e2a2",
   "sha256": "35ee1486f03cb518263527d854984e66b3335345eadddd5fc53c44847fad6846",
   "title": "Trahison [E]",
@@ -2407,15 +2353,6 @@
   "sha256": "50af4e5a5da5e200e3eebc928892d7fc6bf4372408d06bf154f550cd1015aeda",
   "title": "ZENITHALIZE -LUMINOUS-",
   "artist": "姉ヶ崎 寧々 / obj:sok BGA : photonskyto",
-  "level": "2 挑戦",
-  "comment": "推定★6.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "042b7b3b607695a66fa8bdd8f0d618fc",
-  "sha256": "cfac0d8b5c17f980148dd0e2d36d0bb631688a9da1fc5307fd81b0f0a70409ca",
-  "title": "oceanbird [benefic7]",
-  "artist": "Xacla / TOHRU MiTSUHASHi / obj:sok",
   "level": "2 挑戦",
   "comment": "推定★6.0 / 現在:未プレイ",
   "url": ""
@@ -2524,15 +2461,6 @@
   "sha256": "9123d244a7817ce8114c56855d4bbe71c0fca1bf419b108c25428c142cf176b1",
   "title": "Ｍ （さぁ、どうしようかアナザー）",
   "artist": "なおきち",
-  "level": "2 挑戦",
-  "comment": "推定★6.0 / 現在:未プレイ",
-  "url": ""
- },
- {
-  "md5": "d6d1dee40aacc77254701cecea68b094",
-  "sha256": "3985a9e2573f14ee1fb9e750524b56ba3d6936292d7877046340431ac8a2a232",
-  "title": "The Crack of Dawn [White Another]",
-  "artist": "shimizushi",
   "level": "2 挑戦",
   "comment": "推定★6.0 / 現在:未プレイ",
   "url": ""
@@ -2682,15 +2610,6 @@
   "url": ""
  },
  {
-  "md5": "29b0684e44c96d385748fca44f5533b9",
-  "sha256": "b47be767b4960005383ea4458ecfee4849c164be8e87f0c167805f6aedeb0858",
-  "title": "XIII Charlotte-BLACK ANOTHER-",
-  "artist": "m108",
-  "level": "2 挑戦",
-  "comment": "推定★6.2 / 現在:未プレイ",
-  "url": ""
- },
- {
   "md5": "7287cd222a638655c5a81e951d624d39",
   "sha256": "da530318e378aaf0790bffdfbf1841f432ab41110b4215229441700eb3afa5ed",
   "title": "Behind you [Lunatic]",
@@ -2700,10 +2619,100 @@
   "url": ""
  },
  {
+  "md5": "02facb6787e7d8e85e9043a323a2d231",
+  "sha256": "b1d85d3b4078623ccd1cc1b34ef339a955dd99fdb1e43768a7db06f3fb127c54",
+  "title": "BRILLIANT STAR 〜煌星の雫〜[Shooting Star]",
+  "artist": "shimizushi",
+  "level": "2 挑戦",
+  "comment": "推定★6.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "837e606f8f4eb11849562ae3cdb54252",
+  "sha256": "baf4e5bf86e5bd73b02eb2f50cae2c2341bf28c97f3d2e897bf15422f41f70d9",
+  "title": "繋いで！Miracle☆Wish[KANATHER]",
+  "artist": "nmk feat.かなえゆめ/Obj:KANA.H",
+  "level": "2 挑戦",
+  "comment": "推定★6.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "7e8138a072007fa7bf95265d8f9073b2",
+  "sha256": "fc459aca0ae644ca57ac5a5df2fb56d3cac7f608e87f4cc786c5999f74f3d523",
+  "title": "ラスティゲート[INSANE]",
+  "artist": "あとぅす feat.はらもりよしな",
+  "level": "2 挑戦",
+  "comment": "推定★6.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "4459ea485554182dba6ca14b67d81188",
+  "sha256": "d44e1382dd02172aa5fc3217a30be310ff737e1e6f2b17e6b3c7546359c69c98",
+  "title": "Nervous As the Damsel [ごめんね]",
+  "artist": "paraneumann",
+  "level": "2 挑戦",
+  "comment": "推定★6.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "d72fd8244a48425f7a23a0cdfdaf66a2",
+  "sha256": "78cea180d025fc4277722b9f75a317c25e7aafa8aab8f136dfb3aa65ca77806a",
+  "title": "#be_fortunate",
+  "artist": "翡乃イスカ",
+  "level": "2 挑戦",
+  "comment": "推定★6.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "1e4bae27bacaaf7aae5453df1165936a",
+  "sha256": "8f2293278baaeb217f14c078a40102a6e78f14023d2d8b3f58da0ef58d1f644a",
+  "title": "Akasagarbha [INSANE]",
+  "artist": "wa. vs ETIA.",
+  "level": "2 挑戦",
+  "comment": "推定★6.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "4d867375e7e4ee2ce20ca0149f185c19",
+  "sha256": "5cd695407f45cd9863b1f552793b6ae8e9c98f2b0a5c18c686675dd5cf208eb3",
+  "title": "Central GRAY [10tanother]",
+  "artist": "P.E./obj:10tan",
+  "level": "2 挑戦",
+  "comment": "推定★6.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "33c9aa230504e0aa0aaee5d78337c708",
+  "sha256": "f34018a60557f21b749a96fc4f828904ac45c6bc067df3f1c06a1a0a3deed2b7",
+  "title": "GaRaKuTic Dream (useless)",
+  "artist": "NEKI←T /obj:alt",
+  "level": "2 挑戦",
+  "comment": "推定★6.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
+  "md5": "d5ad7c29ca6487da3d45e1f03ae33704",
+  "sha256": "7057afad1b65876045c8c1ac66fb4bf1bc79f5b1c76feb414244d986f892efc7",
+  "title": "Grayed Out -Antifront-",
+  "artist": "Getty vs. DJ DiA BGA:わっふゑ vs. でこちんハンマー",
+  "level": "2 挑戦",
+  "comment": "推定★6.3 / 現在:未プレイ",
+  "url": ""
+ },
+ {
   "md5": "08ea8d9d29444f6af16363dd420de96e",
   "sha256": "830025db8fa8e01c05312268afd4dd5a4ec497d6ce1debc6c075293437a8cab4",
   "title": "Halcyon[ABNORMAL]",
   "artist": "xi",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "8c5e52719646a027b4d832ce115d98c2",
+  "sha256": "5934338bfd5492a6b916c1d9a9d2b040e0d4cd1614722b2e28aa8c2e3551e8a6",
+  "title": "#B2FFFF [SP INSANE]",
+  "artist": "tkqn14",
   "level": "3 ASSIST EASY→EASY",
   "comment": "推定★5.0 / 現在:ASSIST EASY",
   "url": ""
@@ -2718,10 +2727,28 @@
   "url": ""
  },
  {
+  "md5": "3163cb3c5569646dfbe058a762206ae8",
+  "sha256": "878b9120dc1046fa7d399a80aa04024f0ab1cb397da17ba7fd835cebb30936cb",
+  "title": "Aether Sky [F]",
+  "artist": "DJ JUNOU",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
   "md5": "0c5b4261b5478dbe117e7bd3a6add4b9",
   "sha256": "ce057e1a47b857b20eeee545ec060611c75a55e6e1079ba4307d4f49657f7cf3",
   "title": "AltMirrorBell MX",
   "artist": "Grand thaw",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "bebcb4ccdaa9b43840d91a7ccd13e355",
+  "sha256": "ba61a1d53f086ae8a44dd964627d8cf7dfc2bdf6c2941e92783555d0ab2557f1",
+  "title": "Amusing Reflection Rag. [Magical]",
+  "artist": "yukitani / DKN",
   "level": "3 ASSIST EASY→EASY",
   "comment": "推定★5.0 / 現在:ASSIST EASY",
   "url": ""
@@ -2745,6 +2772,15 @@
   "url": ""
  },
  {
+  "md5": "302cc2b1cc7731b2f29796f4c4143047",
+  "sha256": "77dec325aaefa59d1759d016d18224bb1250938d61a7e64ce61dae23de741455",
+  "title": "Asphalt Crack [BEYOND_FIX]",
+  "artist": "∀S∀ obj:京町精華",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
   "md5": "9e9bbc866bfa78dd7783210cbf62750e",
   "sha256": "1aae7a490ab95d10ed92e2077b0ec11bd91f937643fe79080269a8f5847fff7e",
   "title": "BLOODY ROSE [F]",
@@ -2763,6 +2799,24 @@
   "url": ""
  },
  {
+  "md5": "8a686cbf0baac8736554680ca095ef0e",
+  "sha256": "33e39e911002b45ec8cdda641df2da8a7e3a01c5d055119ae5a6a19e9a6f3d7d",
+  "title": "Burning×Warning! [SP INSANE]",
+  "artist": "MiKaDo feat. はらもりよしな",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "5e9dcfae52da50bc072e88eb1162684b",
+  "sha256": "6ffdf6bfb6f2de021cd368321a16b1df6a672ff66b8cd0cfffff0b7346027e54",
+  "title": "Cosmogazer [rainother]",
+  "artist": "翡乃イスカ",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
   "md5": "0ae6aad252b54324e739a245c9efaacc",
   "sha256": "7b700b7c1c1cdb5379ba78f5602a1683cefe95a8efcd9269b672e41a54eb1aa4",
   "title": "DESPERATE -fatal-",
@@ -2776,6 +2830,24 @@
   "sha256": "74cd080ff22139eb4b150923e7fc80886d2b90a2ee66d96a264d01e3737a6d66",
   "title": "Demon's Roar [SP ANOTHER]",
   "artist": "鬼方カヨコ",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "06047207dfad48b69f0332117e69e7f6",
+  "sha256": "be3b674328376b5ae1b02f463482edee94201d2808fee90e2d6a4c45fe97391b",
+  "title": "Derve [Grief]",
+  "artist": "Fl00t",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "9dfd050b672a3f28058198c896a623e6",
+  "sha256": "e029447ba1828281b1e41ee8712a0b203cbf21dcfdcf466339ee0fb658d62ee9",
+  "title": "District IX [Insane]",
+  "artist": "nekomimi_STRaw",
   "level": "3 ASSIST EASY→EASY",
   "comment": "推定★5.0 / 現在:ASSIST EASY",
   "url": ""
@@ -2844,6 +2916,42 @@
   "url": ""
  },
  {
+  "md5": "3e85c076857ccec48336ede25a49f22e",
+  "sha256": "9b1e468c8e1cd560ecfe11031f674947ca7c74ee3e933af399c6f3a36bcd31b7",
+  "title": "Let me go Seaside (Sao-Sao Brilliance Mix)",
+  "artist": "KARUT(Arr.アリスク大好きクン）",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "e30ff61541bc46fea30b81b3f37c60e2",
+  "sha256": "e586ca816cafbbf2bb81451583846cb12dbc57801ae343f570fcd4a8dc3b144f",
+  "title": "Lunatic of the Full-Moon (---)",
+  "artist": "sun3",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "74619d8216f1efcc9aaf040ad2ebd4f3",
+  "sha256": "649ccf70e726678a282e8c0eef5774324ae5254dd3617bef84bce39150092f06",
+  "title": "Lyzoande for sacrifice [Dif]",
+  "artist": "シア(CV:mia)×レイナ(CV:mirina) / Music:Sakamiya",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "2041387d70474998bf74d2d793ef07cc",
+  "sha256": "2e0f00da6facafa9e80a559e564d38ed641b7a28f8b90d2d87d5ae4fe584f628",
+  "title": "MK-ULTRA [isocosa's 7k Insane]",
+  "artist": "Epic Sprite vs S.C.T.L",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
   "md5": "5dad50b54d761072328248937a230374",
   "sha256": "77c1ed6d2e031b5b994ac45c0e30aa8eb0db4c994c537892eb9d12a698e1f9e4",
   "title": "Mirai (busy)",
@@ -2871,10 +2979,64 @@
   "url": ""
  },
  {
+  "md5": "5d16320ae4dbf25972da9e9770838787",
+  "sha256": "e8969837205b0ec38eb5f26cc152ee54ab1e60cc557afc4e2a4b2af604ed9d04",
+  "title": "REspEcT-B.A.U MIX- EX",
+  "artist": "はむ＆kyuu / NORE",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "af4a2231ed7c21fe28f5c9353775be39",
+  "sha256": "2d4fccd8e0cbadaf45357e8a0ab9ebd469d1575096c1523aaf854175ffcc2615",
+  "title": "Rainy [Runother]",
+  "artist": "Yu^ta",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "c39ac8cf82d1bc55fe36863f09569838",
+  "sha256": "5568cbddff520e8fd429894f81ca82544796a170360575796938e50b4569b0e5",
+  "title": "Rainy [雨]",
+  "artist": "Yu^ta obj. Limite + BAECON",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "bce7cf5bce1794770ce3ff3443bb7a71",
+  "sha256": "57a7f1bbcb8ae00092e170f148a7a8c721b019348062ff6f747e05ac1a801e7a",
+  "title": "Replica [ZOI]",
+  "artist": "Lime",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
   "md5": "b252c955763ccc430d7b085977e72cdd",
   "sha256": "664adf1cb3f6d5552d7527dab2ddb639ccbb441f0e325aa8a76fd0d4cf20cf0c",
   "title": "SEPIA -EX色-",
   "artist": "SHIKI/-45 obj:arufis",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "ae3875f342e6f9ac5d475e742fce6470",
+  "sha256": "56545f690b7a98388c3fdb2a2b26e4f298dddbb1cc945d6d5edbcfeb99ef1b56",
+  "title": "Stellaria [Antares]",
+  "artist": "Lime/obj:83929",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "c52c84fbbab7e81c093383814febf3bd",
+  "sha256": "63d486169a2a056566e8ec31fa5f21e9dc5e63229538e7c75b6eabe8f9a28fa7",
+  "title": "Teravolt[Volt Tackle]",
+  "artist": "かんざきしおん",
   "level": "3 ASSIST EASY→EASY",
   "comment": "推定★5.0 / 現在:ASSIST EASY",
   "url": ""
@@ -2889,6 +3051,24 @@
   "url": ""
  },
  {
+  "md5": "de6853cfecc4848e5c7bb77bb4c1bf6c",
+  "sha256": "6baa4e157079e9571030935711ba28dec59773c19fa15e5e4c818e3b5e8bc4c4",
+  "title": "VERITAS [SP ANOTHER]",
+  "artist": "69 de 74",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "21b4c6161aa75946b0692ed375010f68",
+  "sha256": "5d929b1d2e53325c7a6d290e358ee74d64425b35caa2c0cec4a68cbf44115f92",
+  "title": "Wizdomiot[ABNORMAL]",
+  "artist": "ZUN remixed by LeaF",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
   "md5": "6f5191238a207f05643a84d50adcc030",
   "sha256": "f2cac3eb4031335a9aba5301f1fa60b188080874e4e42960f991ca7e4f8fe7f9",
   "title": "before...[7key/AFOTHER]",
@@ -2898,10 +3078,46 @@
   "url": ""
  },
  {
+  "md5": "8653c673887b575e9480d8956f40a38a",
+  "sha256": "ae94c0acb459fe92cd7f60a552079a74246b697df660d50f66dde4b771dd20d0",
+  "title": "eXtremer [super eXtreme]",
+  "artist": "Tiv / Illustration:TAMASABUROU",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "f26f2c8b3fda7112ca197fb01b56aafb",
+  "sha256": "f5837c1f755d7ccfb21144c8f1263161b23a3bda7804cefba0da61ff006fc95b",
+  "title": "electric butterfly -twilight-",
+  "artist": "養土卵 光 / 浜 柔好 / selene.",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "915bfe97b1884cbb37358f0409ea50e3",
+  "sha256": "e53fa5258805a72021cdd078ae3f4b5402aa4b4b7d11a71d4ebeb7dad6641dcc",
+  "title": "rainbow [私たちの幸せだった物語]",
+  "artist": "ああああ [Pattern : 幸せのセレンティア]",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
   "md5": "1dcbfb836809f09a0a83ee1271950d1a",
   "sha256": "e1dda215fd17fc9794d743ce82bae855a50aca6bcbb2c102c1f2e9449449b0cc",
   "title": "sola [Fi]",
   "artist": "nmk",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "0957a43c8b830d1930c29bee63fc1a14",
+  "sha256": "a54b6a8eb9339951f60353ca56b4ab20614e43f74787e07d511c308f8eb7a6c5",
+  "title": "u gotta party [Viva La Vida!]",
+  "artist": "天音 / BGA:Johnny",
   "level": "3 ASSIST EASY→EASY",
   "comment": "推定★5.0 / 現在:ASSIST EASY",
   "url": ""
@@ -2934,10 +3150,55 @@
   "url": ""
  },
  {
+  "md5": "f8ccfd0c9220a82acedb220481fc618f",
+  "sha256": "a265ac5c8af7e6107920912f05ef28c03da0a39fd355c4cf61aa95fbb8ef0baf",
+  "title": "ファクトフィクション",
+  "artist": "daiki* feat.重音テト",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
   "md5": "5e22cad170ef35cb488de29d67c14775",
   "sha256": "9c5b9c0b136b0eaa076afd277a646c3fc080b8ac9cd90c518c70fc39a5bb9727",
   "title": "星屑アポトーシス [Monsther]",
   "artist": "椎名まゆり / obj:Monsta",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "a4f3462a8d2404cb685daf81eb29ecc4",
+  "sha256": "c3bd31f93b0d70e02e9a3b19f3613cbae7fe7ea678221084f3d07f8a3c0bda78",
+  "title": "理想郷周遊記 [REVERIE]",
+  "artist": "Lanait",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "fc393032e77d387d9aa5ef5ff8b52452",
+  "sha256": "69191b13356e10549e8abbf724d598e3e7a776c89bfed30f025d971314d26b5c",
+  "title": "翼の折れた天使たちのレクイエム †カタルシス†",
+  "artist": "Sakamiya feat.前野 mov:hx",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "b603ef4f751ad6c845fc6b296e545068",
+  "sha256": "56ceb8be4e30d6f0ec37921876c9a4588abe3e8eee09a534d87166819374e411",
+  "title": "薄雲 [7KEYS TRISTANOTHER]",
+  "artist": "薄荷堂 龍 / obj. Tristan97",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "bd86e260403822d6a0115e813136c533",
+  "sha256": "bd8911d06f83cc833d8121299b68f7bd64c302570aa086bd94c8dd13a98d514d",
+  "title": "虹夜パレッド -SP ANOTHER-",
+  "artist": "Is-m // あまね（COOL&CREATE）",
   "level": "3 ASSIST EASY→EASY",
   "comment": "推定★5.0 / 現在:ASSIST EASY",
   "url": ""
@@ -2961,12 +3222,48 @@
   "url": ""
  },
  {
+  "md5": "0098e0bb3778912c57bd9fa8f4551437",
+  "sha256": "4195225c50517d53ab3b2d0a2c6a0af7406be5ea9447091cc2fe4aa2312db7fa",
+  "title": "Say A Vengeance [HARD]",
+  "artist": "ETIA. feat.Jenga/ 差分 赤い人",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.9 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "ba3adb82d930f49620ed810cedd73eae",
+  "sha256": "86b83e8d020a6cc7fc837f667a39644f8f02f101d35bc4ed9af3bf2e680b1e9e",
+  "title": "小さなてのひら (Join Handz Remix) [SABOTHER]",
+  "artist": "くっちー/さ",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★5.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "f4b92daac0ae7c21878c3545077a164d",
+  "sha256": "c040e84925aee68c1f3bcdd810f7c3b33ed55a92efa44a087043ecc244b687e0",
+  "title": "Colorful Polytope [Cuboctahedron]",
+  "artist": "あさり",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.8 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
   "md5": "cb7b3d08326adaf0e9bee65de5353dda",
   "sha256": "143d4ecaa9fe8023e2c49944cbbd5bed49fd7720791c68719ce75cf797fd6a18",
   "title": "Midnight Flux",
   "artist": "ProjectG",
   "level": "3 ASSIST EASY→EASY",
   "comment": "推定★5.1 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "33d862bae75c7dfd9004f3777deff093",
+  "sha256": "5ff0b0cbb0660a67298535ed0c58c5d8fe78258cea2e91c66233a20dada12f26",
+  "title": "Ad astra itur ≡☆ [INSANE]",
+  "artist": "Trina Lydia",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.8 / 現在:ASSIST EASY",
   "url": ""
  },
  {
@@ -3015,6 +3312,24 @@
   "url": ""
  },
  {
+  "md5": "02d946340db4001ec78b1e6b9af3a388",
+  "sha256": "3862a984f0a342394d0f62d85fb50a6cc1a327ee60f86017ff6e91c3f0fd34c6",
+  "title": "Destr0yer -Hope-",
+  "artist": "削除 feat. Nikki Simmons / obj:七海千秋",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.7 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "cb5755b7c4795004051db6e6e2cca2c9",
+  "sha256": "abda6e67ca78771e8a5d35b053da9f5f9c6febd80a0b7e5f336c34f1a7cb7faa",
+  "title": "ELECTRiCiTY [音楽の世界]",
+  "artist": "NIKITA / misokabocha",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.7 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
   "md5": "85b09dc64fcc1bab971fb201d46bb97a",
   "sha256": "da360465f16242d930e03e8fd9f577fdad79cf6b439133a4202bbe5f0d2f9c80",
   "title": "ERIS [HARD]",
@@ -3033,10 +3348,82 @@
   "url": ""
  },
  {
+  "md5": "ec5c3ead989b5c4566dde13d913eb076",
+  "sha256": "79f63775f7e248589baf346bdc2b4d233c20bf8e7d482792259f988ecfe353d3",
+  "title": "Happy Blazing Summer!!! [INSANE]",
+  "artist": "kooridori obj.rat BGA:SELDO",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.7 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "31ee4525e55a413491e6c9df2144d385",
+  "sha256": "de878dd03e2d2e61f64e442efc597da9073d526f03cd01c45cee099a49479d12",
+  "title": "ROTTELER'S GOURMET RACE [COURSE 2 : 7KEYS ANOTHER]",
+  "artist": "AOiRO_Manbow",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.7 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "9ce00182078600ac9cc8b2460e4f7761",
+  "sha256": "59f3222a2ed93dbb2b38fa1c8d37a0b0677add70b70acca56c469dd89f48e7bf",
+  "title": "Rainbow Night Party [Arcoiris]",
+  "artist": "Yu^ta (movie: tolz)",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.7 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "f73076c64400c0571e1d4440c1122821",
+  "sha256": "d76f2ad9bfabb07e7016bd82b74d1233faae3190b39c3c5b79609a361a407f09",
+  "title": "S≠M [SP BUNNY EXTINCTION]",
+  "artist": "Genius442",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.7 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "677d9f69a00c26722f978deb18205e7d",
+  "sha256": "8eed0d38ab1f3ffeb425fb99b10a3b8566e6657233c85bef3ae8cbd234520747",
+  "title": "Wu Dao Hongye [ANOTHER]",
+  "artist": "ETIA.",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.7 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "bae9f5ef9e20eef5ade4d781778545cd",
+  "sha256": "e030df1c5c9760baa137215cc33df3b92523311bd3130e526c42c493c80bfb41",
+  "title": "squartatrice [おいっす]",
+  "artist": "美樹さやか vs. 美樹さやか (fw. 美樹さやか)",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.7 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
   "md5": "fcdc14c55ebadeaccab843a2cce15ae5",
   "sha256": "f776673a1141f682332f38d3dd501273fc7d23c02868013d57c4eb4062aca221",
   "title": "インフィニット・パラダイムシフト[SINGULARITY]",
   "artist": "みーに feat. 音街ウナ",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.7 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "a7a7c1b1bb2cb37e897a08c38b51689b",
+  "sha256": "d0dafe56bcdcc5f66f93a4132ee57ad55d26fea9443b460be3238aae8bd50752",
+  "title": "キミとボクへの葬送歌 [A-2]",
+  "artist": "ROKINA",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.7 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "3bc38a1fa6c84ff806dd35e02da7b129",
+  "sha256": "b2ec833d84d667a709ec921b638bd75e71c7857d7ccf807279e5a036b76a5733",
+  "title": "ダークサンバランド[Dark Another]",
+  "artist": "ダークサンバマスター佐藤 -SATOH-",
   "level": "3 ASSIST EASY→EASY",
   "comment": "推定★4.7 / 現在:ASSIST EASY",
   "url": ""
@@ -3057,6 +3444,15 @@
   "artist": "nmk feat.橘花音",
   "level": "3 ASSIST EASY→EASY",
   "comment": "推定★5.5 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "3223af2293e8b99c9dcb6a9e27bdca35",
+  "sha256": "c36c5285491697bc53f7790eb1483bbe90eb3891cbfadc7b7340acff88118f9b",
+  "title": "チョウの標本 [LA]",
+  "artist": "Process 2.3.1. obj:ラピス",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.5 / 現在:ASSIST EASY",
   "url": ""
  },
  {
@@ -3091,6 +3487,15 @@
   "sha256": "5d76d5709ad239c1dc48132dda8c183b437766074f1d8ca10b801ed754a5963c",
   "title": "Fantasmagoria [MANIAC]",
   "artist": "MONO",
+  "level": "3 ASSIST EASY→EASY",
+  "comment": "推定★4.0 / 現在:ASSIST EASY",
+  "url": ""
+ },
+ {
+  "md5": "356fbb97fa6adcae12a1d1df82793d0d",
+  "sha256": "661b43cd288fde4a2555060cbb43953cac8b9ee1c3e00ac8d30c3df89b8a5bdf",
+  "title": "Tsukuyomi [ANOTHER7]",
+  "artist": "Lime",
   "level": "3 ASSIST EASY→EASY",
   "comment": "推定★4.0 / 現在:ASSIST EASY",
   "url": ""
@@ -3186,120 +3591,12 @@
   "url": ""
  },
  {
-  "md5": "7f85bc9dae50ff37aa3f51a89c8e42f2",
-  "sha256": "269d25326b82655d9a272a11cd3ed6ba8dd9b7c99193ab840621ca9c3ea06de1",
-  "title": "Road to Dwarf -Little Princess Medley- -EXTRA-",
-  "artist": "REX",
+  "md5": "5f8a4956f3a28633743a2499e9bb2084",
+  "sha256": "5ff45df49670d1e825f9ad8ae22b66ebbff4998aeffe671ae029e19ebec406a0",
+  "title": "未来予想図に淡い希望を 「第1話 物量」",
+  "artist": "kei_iwata / KeiuO + 内村徹",
   "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★3.4 / 現在:ASSIST EASY",
-  "url": ""
- },
- {
-  "md5": "4c8d82ccf93dd4ea622201c89d2fb6d9",
-  "sha256": "26997726dd2f6d38e0516e544d0022133e641822571454a8499a9e3f958760a3",
-  "title": "NightTheater [Thriller]",
-  "artist": "わかどり",
-  "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★3.2 / 現在:ASSIST EASY",
-  "url": ""
- },
- {
-  "md5": "e4a77faace8adb994e6c80ee575d75b3",
-  "sha256": "c43b82243080e602f95c70b2b603fcf28652f0f8eeb2dc193e976dd4deb08da5",
-  "title": "Scaffold -Execution-",
-  "artist": "ETIA.",
-  "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★3.1 / 現在:ASSIST EASY",
-  "url": ""
- },
- {
-  "md5": "91f9dc675a8f646808b2834441ca423f",
-  "sha256": "d2a88a6cc0fe6196857012cd3b85ddcc1b537719fa51747269991664932fc55d",
-  "title": "Magical Love Words(Maniac)",
-  "artist": "源屋feat.ユスラ / air",
-  "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★3.0 / 現在:ASSIST EASY",
-  "url": ""
- },
- {
-  "md5": "d3765dcc4e332f4af4d72ecd41c77946",
-  "sha256": "13b6112cff6525f01f06e71273079bc2ae0d905c859ba338a9ec1db94eb3f071",
-  "title": "Squeeze Me (Radio Edit)",
-  "artist": "Satsuki Akatsuka",
-  "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★2.9 / 現在:ASSIST EASY",
-  "url": ""
- },
- {
-  "md5": "c6a71d3a6d1311146aeff1b371c8fc19",
-  "sha256": "6d29aac4a89422b78d6c0fbe2be18c82bcda6db63d3f9c65b1844e6d107518a9",
-  "title": "Start over agaIn (BMS Edit) [Insane]",
-  "artist": "Sakamiya feat.一花",
-  "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★2.8 / 現在:ASSIST EASY",
-  "url": ""
- },
- {
-  "md5": "d9db6e695cc2057e2c85398cc6010703",
-  "sha256": "94ae38142fed504bf51499c932c717d5d921336dee9999e376fee2cd3ed317a6",
-  "title": "lale [FW-terrace1990]",
-  "artist": "Tiv",
-  "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★2.8 / 現在:ASSIST EASY",
-  "url": ""
- },
- {
-  "md5": "4de642df5814292d66db1f011f63a676",
-  "sha256": "8d1d1deb26bf3331a6b4c0933aa4475d11bf5a91ced162a2faed7d8e895bf9c2",
-  "title": "Prismrose [Blossom]",
-  "artist": "qfeileadh feat.レゾナンスもえこ",
-  "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★2.0 / 現在:ASSIST EASY",
-  "url": ""
- },
- {
-  "md5": "0e34aa0ab38a287c5762921d100ce875",
-  "sha256": "49a1b866d2857415405e75abb4a7b8f311e194d607789a8b2f2db0d49878054a",
-  "title": "竹 [ANOTHER]",
-  "artist": "立秋 feat.ちょこ",
-  "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★2.0 / 現在:ASSIST EASY",
-  "url": ""
- },
- {
-  "md5": "d7e0a3bf116e734ab1194e99dbfb3684",
-  "sha256": "06d69f6e85bbb3be1a7adfc58bf3d15eb03479b8265762489f30070a8e870e8d",
-  "title": "orangegirl sentiment [Maniac]",
-  "artist": "recognize m. ;bgaparty / obj.siokaze",
-  "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★1.9 / 現在:ASSIST EASY",
-  "url": ""
- },
- {
-  "md5": "4fac8bb513c9d4e979a1ce5ddd5993a3",
-  "sha256": "4559d96b7447175cbe86bfd0ec799b5675ebccece1f64c9c737d9773b4898c32",
-  "title": "Pangaea[IIDX]",
-  "artist": "sasakure.UK",
-  "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★1.9 / 現在:ASSIST EASY",
-  "url": ""
- },
- {
-  "md5": "0297acfbb8be061caef1f327c0ea4316",
-  "sha256": "1b79131fc2147db32f6b988d17828ef99109873a49ce21bed5da0b4427144070",
-  "title": "la noche (end of mix)",
-  "artist": "NAGI  obj;江澤",
-  "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★1.0 / 現在:ASSIST EASY",
-  "url": ""
- },
- {
-  "md5": "754688069f5cc449c231cc34b1743f97",
-  "sha256": "3375825813e06c5a3eece05a1f6279e56355a03de7e24a6e37bf7b5959ed75d0",
-  "title": "Artemis",
-  "artist": "MONO",
-  "level": "3 ASSIST EASY→EASY",
-  "comment": "推定★0.9 / 現在:ASSIST EASY",
+  "comment": "推定★4.0 / 現在:ASSIST EASY",
   "url": ""
  },
  {
@@ -3348,6 +3645,15 @@
   "url": ""
  },
  {
+  "md5": "3513c32afa9745f0ace1eac16003710f",
+  "sha256": "d15bd6a3f0b1552e38d57beb97852728c9f1a3053482c12b6d8b9e1f0ad1535d",
+  "title": "DEATH SENTENCE (-w-)",
+  "artist": "kohaxy / nbunnyuwu",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★5.0 / 現在:EASY",
+  "url": ""
+ },
+ {
   "md5": "ad6180fee0369366d933472ad6080ec4",
   "sha256": "fcd15d3b60a5c67f05ba26a31940e4dab6fc1c2ad50f13accffe136f57001809",
   "title": "DRAGONLADY (7keyEX)",
@@ -3375,6 +3681,15 @@
   "url": ""
  },
  {
+  "md5": "3e601bd3f34ac8a247045da0e442f011",
+  "sha256": "b05c4f18b3efd84fe0d9f854afb7bf55d1c9f4087a92902a50b34ffb0c7f4848",
+  "title": "Gun to Childhead -Despair-",
+  "artist": "eicateve / Mentalstock",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★5.0 / 現在:EASY",
+  "url": ""
+ },
+ {
   "md5": "35eb1ad4638daff747cdedd9917f3b7e",
   "sha256": "5617d63aec780f9cef967fb4b6fe9f543bf4478bf886ed5f683a0d05dd731a16",
   "title": "Hydrangea Cafe(BMS edit) [ANOTHER]",
@@ -3388,6 +3703,15 @@
   "sha256": "6d113e6555d8fce492e3f276b1a8fe74ee015f85aab9218986fceedeff547380",
   "title": "Jade Star [alternative]",
   "artist": "SHIKI/ 壱air/obj:lobsak",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★5.0 / 現在:EASY",
+  "url": ""
+ },
+ {
+  "md5": "d1c385f99b7a276c407a80280aa3fa7d",
+  "sha256": "a9a2f0438a87cb2714b9911bf3a066eac92148f226ee24010d4a6898afc2b616",
+  "title": "LAST PROPOZE[INSANE]",
+  "artist": "あとぅす feat.橘花音",
   "level": "4 EASY→NORMAL",
   "comment": "推定★5.0 / 現在:EASY",
   "url": ""
@@ -3411,10 +3735,28 @@
   "url": ""
  },
  {
+  "md5": "b11c5327a7a8300a9058e557b6da1039",
+  "sha256": "731c1e9b2631fc6fa8f2d446ad61219a0fbf2cda2bb13984a90afbc0cb04c040",
+  "title": "Marmot [INSANE]",
+  "artist": "Lian",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★5.0 / 現在:EASY",
+  "url": ""
+ },
+ {
   "md5": "94557620e6e20bb58f9df44d58243636",
   "sha256": "f33d70c1ddf080421ebcab907c8997697d24ff6436c7f52db7d90a5a3e696ba4",
   "title": "Moon phase Encounter (月面旅行)",
   "artist": "ねこみみ魔法使い obj:WAYA",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★5.0 / 現在:EASY",
+  "url": ""
+ },
+ {
+  "md5": "16ce3a83a1e33743812cc59ffac21623",
+  "sha256": "cc71aff815eb86a7d50d6bd7495992f04b424c34797d9902555124c7aeb407d2",
+  "title": "Oracle [Cute]",
+  "artist": "Utuka",
   "level": "4 EASY→NORMAL",
   "comment": "推定★5.0 / 現在:EASY",
   "url": ""
@@ -3456,10 +3798,37 @@
   "url": ""
  },
  {
+  "md5": "9a482e0b697042322bc7cad50fa93c5c",
+  "sha256": "ca278c2a78d117af3f0de784f1bceaf1c504ba110e80c510c660baa2a40f4419",
+  "title": "breathe [SP INSANE]",
+  "artist": "qfeileadh",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★5.0 / 現在:EASY",
+  "url": ""
+ },
+ {
+  "md5": "3630d0ec582727bf9cf4c2fb025ccc85",
+  "sha256": "55bdc8356625f62c4fb9e4256ba8e5c09287f9239f91dfa8fbc7fd858b8d1a3f",
+  "title": "perfume of reunion [old's cool]",
+  "artist": "parakeet41/2",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★5.0 / 現在:EASY",
+  "url": ""
+ },
+ {
   "md5": "78459a4cb7bcbece4722c835621e1bdf",
   "sha256": "63755c31ada962685b4ecd8360cf83919798b8df64347a2288112792e592eb00",
   "title": "sensitive(AFOTHER)",
   "artist": "white crystal / black train",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★5.0 / 現在:EASY",
+  "url": ""
+ },
+ {
+  "md5": "c9dd3025d7df7f8730201dc46051c32a",
+  "sha256": "89b50ec4137425da1f1a69643bf000f86a538d7fa7435e4837f9c2600bfa777b",
+  "title": "techいも [7K INSANE]",
+  "artist": "Du Vel Mat Te",
   "level": "4 EASY→NORMAL",
   "comment": "推定★5.0 / 現在:EASY",
   "url": ""
@@ -3492,6 +3861,15 @@
   "url": ""
  },
  {
+  "md5": "dce9793e55b5462723279b280cfb9fd7",
+  "sha256": "49d99b832f0924e5dd18be68fb5821018bc270baa50182bdc0ab64e25ccf6752",
+  "title": "アズール <ABNORMAL>",
+  "artist": "メスクラ (エヴァたん＆メコたん)",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★5.0 / 現在:EASY",
+  "url": ""
+ },
+ {
   "md5": "c54c1db625302b890e94a67e1b0ee32d",
   "sha256": "c810384bf08ae2bceec3d29f88f201d1a0c6a1608604ee271ebddb7aead5789a",
   "title": "モリオンの姫 [INSANE]",
@@ -3510,12 +3888,30 @@
   "url": ""
  },
  {
+  "md5": "b7387dc90a66b0d3dad3460eb3c70a9e",
+  "sha256": "e216b27d2228ce3c7ee1d40b4d04497424c7402a979aeca255eb257452041648",
+  "title": "蓄積×フラストレーション [交錯×アサーション]",
+  "artist": "q/stol ft. rebecca / obj:BAECON",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★5.0 / 現在:EASY",
+  "url": ""
+ },
+ {
   "md5": "610531ec78ecfcaf6824192c5abe8372",
   "sha256": "fbd800dbde5adacdef540d12fda392550a928aa83f99bd17d6b09dbfbd6d9512",
   "title": "覚醒フィールド-A.T.フィールド-",
   "artist": "cosMo / nmk / 奈那樹",
   "level": "4 EASY→NORMAL",
   "comment": "推定★5.0 / 現在:EASY",
+  "url": ""
+ },
+ {
+  "md5": "241788343a4c27756ce12c8da82c757d",
+  "sha256": "fb843b6f6ca25c758eeaee7d3995f37c425e0f5e8e6b15544010187b0da405a9",
+  "title": "Best in Me [SP EX]",
+  "artist": "ADVANCE EVOLVE",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★4.9 / 現在:EASY",
   "url": ""
  },
  {
@@ -3591,6 +3987,15 @@
   "url": ""
  },
  {
+  "md5": "55642440c263d85c5dcfedbb24109831",
+  "sha256": "9525352bc8ee65d7adc2db0328c98a2319b6bb48cfaa7b73db07cc05153b0d7e",
+  "title": "ステキナミライ (キラキラ)",
+  "artist": "カラフル・サウンズ・ポート",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★4.9 / 現在:EASY",
+  "url": ""
+ },
+ {
   "md5": "7d6532887254b85e0b79c587f71e6706",
   "sha256": "6cedb2d3990ef9f2e0a8fed99ebfdbefc1104b9957109be26feb5c200a6c804e",
   "title": "Unshakable [Spiral Horn]",
@@ -3609,6 +4014,15 @@
   "url": ""
  },
  {
+  "md5": "6d521cd91cf2ebb4301031d690d1acb8",
+  "sha256": "4272d6fd8ae71bc02bd76905fb4dc6cc01858922a581ad29466913e8cbe8ddd5",
+  "title": "Fallen Sky [Maniac]",
+  "artist": "s1dou×Cutos feat.咲良ゆの obj:1008",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★4.8 / 現在:EASY",
+  "url": ""
+ },
+ {
   "md5": "01371b44dc89b5ee1fbe84c3efbf4a25",
   "sha256": "bdcbe68df77d7afbbbf8236faee40962d5bd1b2f11654ad3e73657d841bd2ad8",
   "title": "galaxy fall -SP ANOTHER-",
@@ -3618,10 +4032,37 @@
   "url": ""
  },
  {
+  "md5": "f47108c4a3706d42fb4d7d815848077c",
+  "sha256": "54e945f68f5a7500f6ecc74515ab11766c76aede35ff180d670640140df2603e",
+  "title": "ELECTRiCiTY [SCiNTiLLATiON]",
+  "artist": "NIKITA / misokabocha / obj:NASA",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★4.8 / 現在:EASY",
+  "url": ""
+ },
+ {
   "md5": "4a11ad87a53029ad93eeaa7936cdcdb8",
   "sha256": "231534e437d7e133f2b2ac7ea1813dff3b1e8cb952e4200b10d5cb2e2b19f0f9",
   "title": "森 [炎]",
   "artist": "森きるは",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★5.2 / 現在:EASY",
+  "url": ""
+ },
+ {
+  "md5": "13af2107a63277e68e9b5926ec92ce26",
+  "sha256": "59b824e94184c3e3f9f0eeba1dec627ea16a6425d985c3bc42f81c183123a551",
+  "title": "BIG LOVE [Z_style]",
+  "artist": "Alkome",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★4.8 / 現在:EASY",
+  "url": ""
+ },
+ {
+  "md5": "0b1582496c59b4a97f44a599ff900b51",
+  "sha256": "d87984341785e68b3e9e3343a9ab5b2d1ad2857081b0791a6b59ab927ba54a5e",
+  "title": "Air",
+  "artist": "SHIKI / 74",
   "level": "4 EASY→NORMAL",
   "comment": "推定★5.2 / 現在:EASY",
   "url": ""
@@ -3663,6 +4104,33 @@
   "url": ""
  },
  {
+  "md5": "1792998f6e8ac305434b9528f8d72920",
+  "sha256": "a63419864b4cd4c1bd15cea1549447ef2ee87a8a7c4705178aed7daa9baacad2",
+  "title": "take me to the moon [T]",
+  "artist": "uma feat. ましろ /obj.Fluchpuppe",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★5.2 / 現在:EASY",
+  "url": ""
+ },
+ {
+  "md5": "94eb782631ae8a42c1ac9bf0ce405fa8",
+  "sha256": "ff911a33b240b78f688fd9db91b315790f0a38275f6df90b926033863f25d777",
+  "title": "Static Noises (SP BITTER)",
+  "artist": "syzfonics / Lime",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★4.7 / 現在:EASY",
+  "url": ""
+ },
+ {
+  "md5": "7b5c05702b6d3ec6ab807ff040e5b5a6",
+  "sha256": "0759ae06e09f29f108ba7de55fca5f43377f8d860e5993e7075c0c9b3c21dab0",
+  "title": "ARC DiSCHARGeR [INSANE]",
+  "artist": "hard",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★4.7 / 現在:EASY",
+  "url": ""
+ },
+ {
   "md5": "6b73ab790521416d75b49ac73bb19555",
   "sha256": "93a6c8842d6a7de831b0a441121173ea59868f98a191314518f76f146dfa0f01",
   "title": "Carnelian",
@@ -3699,10 +4167,28 @@
   "url": ""
  },
  {
+  "md5": "3f9a437c420c65e70ae2049bcc0f1eb1",
+  "sha256": "b84fa47a07c258f7c731f2ad3d90d4659a8fc86e15acb387bd1bdc29c573dd74",
+  "title": "unripe [SP INSANE]",
+  "artist": "YuKa feat.宮舞モカ",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★4.7 / 現在:EASY",
+  "url": ""
+ },
+ {
   "md5": "bc6b095f7f03cf5f23b887062fbce81b",
   "sha256": "73d0425f1e8bd7b1d97585863aac24158c928a0ecdd347266abc359839eaaf67",
   "title": "スピカ [Elgafar]",
   "artist": "qfeileadh / obj:monaka + C4 mov.アトリエ海百合　feat. レゾナンスもえこ / ハタイッセー",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★4.7 / 現在:EASY",
+  "url": ""
+ },
+ {
+  "md5": "2516ca1964a70d9f58c82bd94ae2c0f9",
+  "sha256": "b484b7ad7e876a763c532f230e1988c55fef630b178ab0768f88c3f3c0806f0b",
+  "title": "推しの子はビスクドール [推しの譜面はビタテドール]",
+  "artist": "yassu",
   "level": "4 EASY→NORMAL",
   "comment": "推定★4.7 / 現在:EASY",
   "url": ""
@@ -3811,6 +4297,15 @@
   "sha256": "7fa34407e48d30ea4461ccd3f41653696c216cbde25e8984aa01ca4fb33e7d5d",
   "title": "magia [Insane]",
   "artist": "P4koo/Thekara",
+  "level": "4 EASY→NORMAL",
+  "comment": "推定★4.3 / 現在:EASY",
+  "url": ""
+ },
+ {
+  "md5": "2382e1c3fc2e4ef5d1e815da8235111b",
+  "sha256": "7254fb066505a83ea8f0142ef22ff59e0ad7f2edeba7aa3b0cb48798de2b8c4e",
+  "title": "x-Aria -frenzy mix-(another)",
+  "artist": "篠螺悠那 /A-zert",
   "level": "4 EASY→NORMAL",
   "comment": "推定★4.3 / 現在:EASY",
   "url": ""
@@ -4005,208 +4500,37 @@
   "url": ""
  },
  {
-  "md5": "276170e35b66b083f61efbda3be4380a",
-  "sha256": "02e60d285ce8891749d3e68c96566044acf9b9f4b8cb28bd30ece7b442b5ed9d",
-  "title": "Dance Doll Dream [puppet]",
-  "artist": "daisan feat. えみゅう。 / zue-row",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "e899a442afc91c738f8c666a91c3ce17",
-  "sha256": "f479661c9cda5322f27eac615b2cf6a903db43b9ab0e7884e079b6d6ce8b597d",
-  "title": "Debut -SABOTHER-",
-  "artist": "sweez, tigerlily, roop feat. lily, photonskyto/さ",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "3213380b921dd1275fb392c0080f07ae",
-  "sha256": "a446a5195b0618bf1717e7e2dd4a65fd587b91e7cd78e256928e1c0d5c59e5ff",
-  "title": "Drop Down [SP Insane]",
-  "artist": "LunaticSounds / ShiginoEicar",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "5e3711f2f576f3929156c9594b87efac",
-  "sha256": "db0451a842b8a31f079e7d8b7da03e26c9c3c92ecebd695d0d9ab81139694e31",
-  "title": "Engine [SP Insane]",
-  "artist": "Music : eFeL / BGA : 鑓田(Alpha complex)",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "b745fe72b232f5ce1e4d28e92faa9097",
-  "sha256": "c82bc160a720235f1f029f3383266ddad80f270329e3cb7eea2e4d94b975b809",
-  "title": "F -Extra-",
-  "artist": "bubbles obj:mattun",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "c2caa544ab35519f727510ba30de8961",
-  "sha256": "ce19bb191746c338a6d3bd044fa0447ad7fa8b504e1fa2d451d18b5a039810ff",
-  "title": "Faith.[SP Lunatic]",
-  "artist": "CrossGear",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "5bbc3af4d70b38aa06dcab3497fd1ec1",
-  "sha256": "39b074c01c464383463290ed688f3cd598e9edadddf81643314a48a7b9b64175",
-  "title": "First Super-Skullcat [cat's walk]",
-  "artist": "Nakaiankow / obj:NASA",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "b16cddd6f8e015e8dcbd39be925fb13d",
-  "sha256": "60991e5d8b1ca477000fc5a0365021c8bb614d7e589d6f632278b619e6ccfe93",
-  "title": "Flicker [E]",
-  "artist": "Qga obj:Fender",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "b22717c38a3b9c0cadf4ee7be6bc4875",
-  "sha256": "c953d5b614dc7b785c67918694f1be6e130cf51a552951676a841752f83849ff",
-  "title": "Floating Garden [Hortulani]",
-  "artist": "TrioStaR x Lilyca* x Mentalstock",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "429e9d7c9eb6ac6bd03084062ee257c7",
-  "sha256": "cfe795182b8892bb0aff5beff21d9543a4c6b2683cb6480ccfcdb34a2d2ffed0",
-  "title": "Funny Funky Freaky [F]",
-  "artist": "mommy",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "109e82503e96f9fab2dc88cec3c7e80b",
-  "sha256": "21f7813a216aed2d34775136ca0b7099ec4a80c2efca7df32add8c0b147ba027",
-  "title": "HAMMER the TANGRAM　（苦しさアナザー満天の星空）",
-  "artist": "beatMARIO",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "9519fdbc51a79e42b444e050b7d36e50",
-  "sha256": "ed25e6df7a54fa90eb741a3044d2825f38826956d06cc170563721f66f45754a",
-  "title": "Hybrid Intermission -Hy Speed Remix- [DHMO]",
-  "artist": "5*LEAF / obj:みっと",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "f6f7774325fbaad9bdeef271faa755e6",
-  "sha256": "793c40c0ba74503c6f165a7e0764f733583a889e8696143725f26552a7ac175a",
-  "title": "L.D.(Rock Arrange Ver.)[HARD]",
-  "artist": "Andy Lee arranged by Saka-ROW組 arranged by ストロー/差分 赤い人",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "7aee705ad2b6e16eb7d50d29dca5acb2",
-  "sha256": "c9bf5cecbd61752832a02df8fc4f04064d09167adfa46615b98a2cc65d6c0fe1",
-  "title": "MASAMUNE [三日月]",
-  "artist": "NS-Factory",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "f1e379b31e04d7be85fba52f0e3ba833",
-  "sha256": "092463681320d3db370905a92e334c7bf1eb45ee0cc49d051c8066e4c8eba970",
-  "title": "Memories of Sky-CoolDownMIX- [7another]",
-  "artist": "やっす〜/A-zert",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "c962ec11100d6174dbbe8ef052315dac",
-  "sha256": "92add8c7e23ae4182f7778100600133d06ef42af4d31b5df65b2c7c0a93aa586",
-  "title": "Musica de Aves [windmill]",
-  "artist": "Chitose",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "cc117d0521097efbfc5bb461a168ccf0",
-  "sha256": "87c18dcd31d37a7f12f39033eca96d1aa7a6c0441fc94c7f99b5104572318cd1",
-  "title": "Ocean Memory [Rea'du]",
-  "artist": "Junk",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "3b1720173791f15ecf42647887e8ec98",
-  "sha256": "6bab44a3c08cb3c073bfb7e49232afe7c79256f4fa8923e3f9f6e9cde61b415e",
-  "title": "ROTTELER'S HOME \"seven eduardo edit\"",
-  "artist": "clap stick",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "27135a2dd5d98bddb4a9453bca9487c5",
-  "sha256": "1a4f611999ecc2d48c75f71a60b67873d45edcaaa5152b27bbd7762738a2ed82",
-  "title": "Romancecar (Kukan Junkyu Edit) [7keys Another*]",
-  "artist": "jet:tones",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "b4d37a0db1fc780754dea0bd47508a68",
-  "sha256": "e42677a102e4fae9804bced45f84cdeaa34c208e8f80ab26dee23d8f1c09215c",
-  "title": "Ruined field -ZERO-",
-  "artist": "Y.W obj:monaka",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "8c5845344d759bf01b677b1dfe5c5282",
-  "sha256": "d82e88a3dfd6b6c8eb9613156391a9a3a506d173d9e519c21d86909a489e04a9",
-  "title": "Seasons [EX]",
-  "artist": "あさり",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
-  "md5": "8699cec85a8c7493757b21eb910c4358",
-  "sha256": "05b8d15c7de8f342ebab19f5ca3f15eae196509f9d5155bdf82bfdf89f0af91a",
-  "title": "Soul of Deep-sea Fish[queER7]",
-  "artist": "HOUJIROU/obj_jakko",
-  "level": "4 EASY→NORMAL",
-  "comment": "推定★4.0 / 現在:EASY",
-  "url": ""
- },
- {
   "md5": "e4f4a8ba879869391b18bfd6d3e8744f",
   "sha256": "a457cfb60602e1589594f08290de0a77a5219dbbc28bcd909c9dbfc37078de83",
   "title": "Another [transcend]",
   "artist": "polycube mov : レク / obj : ELIGOS",
+  "level": "5 NORMAL→HARD",
+  "comment": "推定★5.0 / 現在:NORMAL",
+  "url": ""
+ },
+ {
+  "md5": "099bba7a9dda938b26d5083d61c19cb1",
+  "sha256": "3625fe6f08a9728aa4af82f53722ae57ed3b2e8a62ca43eb3d8f2da184365fff",
+  "title": "Deublithick[HARD]",
+  "artist": "激辛マニア /差分赤い人",
+  "level": "5 NORMAL→HARD",
+  "comment": "推定★5.0 / 現在:NORMAL",
+  "url": ""
+ },
+ {
+  "md5": "4c6b83d01a07901da835c387bdbd4dfc",
+  "sha256": "952eb434954d65eecb49427e435cd8be6fbfcd7b408a5a515ede9b3b78d22fb6",
+  "title": "Farewell, sunset clouds. [E]",
+  "artist": "SKY.",
+  "level": "5 NORMAL→HARD",
+  "comment": "推定★5.0 / 現在:NORMAL",
+  "url": ""
+ },
+ {
+  "md5": "bc5d6b511313284a60a035f8019387ab",
+  "sha256": "77062754702c47707e9910f0556e87804044c1306673c90caaadcd515254482f",
+  "title": "Name of oath[HARD]",
+  "artist": "void feat. コツキミヤ , Gt. えば /差分 赤い人",
   "level": "5 NORMAL→HARD",
   "comment": "推定★5.0 / 現在:NORMAL",
   "url": ""
@@ -4230,6 +4554,24 @@
   "url": ""
  },
  {
+  "md5": "de40be2b4c0d069304e5dcde4a92358e",
+  "sha256": "1859223fc193276b4d68ff1d4b88e82581504cbf96e9e5883e272dad6fb74edf",
+  "title": "レシュノルティア[INSANE]",
+  "artist": "あとぅす feat.はらもりよしな",
+  "level": "5 NORMAL→HARD",
+  "comment": "推定★5.0 / 現在:NORMAL",
+  "url": ""
+ },
+ {
+  "md5": "d6276412e050468e0ae681ba83a0fa3e",
+  "sha256": "58c1953dc3e8bf1adf5bdbd146507149b01e8443f552524073073d4cd686e0f8",
+  "title": "Schwerkraft [sagANOTHER]",
+  "artist": "ROKINA / obj:sagoo",
+  "level": "5 NORMAL→HARD",
+  "comment": "推定★4.9 / 現在:NORMAL",
+  "url": ""
+ },
+ {
   "md5": "58b9afa7ad0340e0fbad864ee1727250",
   "sha256": "dabc47974d1a998145302b566330ca4691bb473cdd84e183941bdafa600384ec",
   "title": "シグナルほっぴんぐ [⌒c(∪・x・)]",
@@ -4248,10 +4590,37 @@
   "url": ""
  },
  {
+  "md5": "663c0b074edce0577734076898b6b4b9",
+  "sha256": "2192a307ec96b786b9ca33ec281b35fd3fc5af95c7a8c5bfbf0ef1c72e6843b6",
+  "title": "白昼無 [ANOTHER]",
+  "artist": "女川傘 × etowa feat.記憶に残る",
+  "level": "5 NORMAL→HARD",
+  "comment": "推定★5.3 / 現在:NORMAL",
+  "url": ""
+ },
+ {
+  "md5": "f7e5e1f84f704d5abf8eb4f6bfffc880",
+  "sha256": "b2fc4329bb28ca271c7a70a556b84675f86a34bccbd4dadd01430bfed6ffaf53",
+  "title": "THEY'RE COMING!! #ムズイ！！",
+  "artist": "ですワ",
+  "level": "5 NORMAL→HARD",
+  "comment": "推定★4.7 / 現在:NORMAL",
+  "url": ""
+ },
+ {
   "md5": "6e8f0fdeebd9e2bd83039afd3f7036cc",
   "sha256": "a7a5fb8ffd00383232e1ee05f1ed76a0c145feb5f81e63b36d86b41a4b6f3205",
   "title": "Gynandromorph -Hopeless-",
   "artist": "tarolabo obj:七海",
+  "level": "5 NORMAL→HARD",
+  "comment": "推定★4.7 / 現在:NORMAL",
+  "url": ""
+ },
+ {
+  "md5": "30d1dfda3ddf0d73d93fe25dd1614ba5",
+  "sha256": "32f52653acaddd63ef8b1dd130f47f895a4445ccc32760b9c08223f58fe7fab7",
+  "title": "Ophelia[SEIRYU Easy]",
+  "artist": "Lime obj:ξ青龍ξ",
   "level": "5 NORMAL→HARD",
   "comment": "推定★4.7 / 現在:NORMAL",
   "url": ""
@@ -5026,78 +5395,6 @@
   "sha256": "780f78ef4d6b9ddd1d6247156b0563a316476f469470e5725d3d2862485f0e40",
   "title": "Fakeover[SP ANOTHER]",
   "artist": "NIKITA / nabehiro",
-  "level": "5 NORMAL→HARD",
-  "comment": "推定★1.7 / 現在:NORMAL",
-  "url": ""
- },
- {
-  "md5": "cd6d33af495b5b69d68536187c590406",
-  "sha256": "8be0be4622847bd33639b97707141c20f6b553c609819b7ecf725c4639e9c779",
-  "title": "Fleeing Sunlight",
-  "artist": "おみー",
-  "level": "5 NORMAL→HARD",
-  "comment": "推定★1.7 / 現在:NORMAL",
-  "url": ""
- },
- {
-  "md5": "e22484ff579204847425de6a0cb93158",
-  "sha256": "2585d7dba06e33be32fef281c9bfa5f5bd7f23cf53959df07571014f8793d320",
-  "title": "Good Life [ZOI]",
-  "artist": "litmus* / movie : Kazari obj:SUZUKAZEΛ",
-  "level": "5 NORMAL→HARD",
-  "comment": "推定★1.7 / 現在:NORMAL",
-  "url": ""
- },
- {
-  "md5": "eb70f10e25ae2c02146f8512bbb8ab79",
-  "sha256": "b48758192c0fcdb7303c7b17368da1cfea3e9842c9c48e9fccfeb0d8614f2d20",
-  "title": "JUGGLE -SPINNER-",
-  "artist": "Ras / obj:K-SPIN",
-  "level": "5 NORMAL→HARD",
-  "comment": "推定★1.7 / 現在:NORMAL",
-  "url": ""
- },
- {
-  "md5": "732c0cf3b603a6d9fd62b21ca96c9894",
-  "sha256": "69bfca1c0260e043d2111106da907dc0dd038a87fc024a1b94e3c385a756d303",
-  "title": "Loli Plaza (pms edit) [MANIAQ]",
-  "artist": "wigen_ / obj.siokaze",
-  "level": "5 NORMAL→HARD",
-  "comment": "推定★1.7 / 現在:NORMAL",
-  "url": ""
- },
- {
-  "md5": "4f3b5403ec82d5f2cde0a88c13c12a23",
-  "sha256": "7de2a99d0f4c9345c947b3f7c3a3bcf4e37ca55321c61ae7f9409768dc774a82",
-  "title": "Lots Of Spices [甘口]",
-  "artist": "Hammer Switch / BGA:Johnny / obj:NASA",
-  "level": "5 NORMAL→HARD",
-  "comment": "推定★1.7 / 現在:NORMAL",
-  "url": ""
- },
- {
-  "md5": "b4d33ad62e4e4ac6b443e03346bb22b0",
-  "sha256": "7bb9188ee467bdabcd67a4d59af5e67198bfc4c3bcfe7843a2f48b2b61598464",
-  "title": "Lucid Dreaming [U]",
-  "artist": "TiS feat. maho",
-  "level": "5 NORMAL→HARD",
-  "comment": "推定★1.7 / 現在:NORMAL",
-  "url": ""
- },
- {
-  "md5": "03180c94e63bfd223a50366bb58051f2",
-  "sha256": "3ed084b9de5772b7040dc15826d6eea2c8389cae533161d9a4a07063fe0dde67",
-  "title": "MIMAKARU [SP ANOTHER]",
-  "artist": "潮音きつね",
-  "level": "5 NORMAL→HARD",
-  "comment": "推定★1.7 / 現在:NORMAL",
-  "url": ""
- },
- {
-  "md5": "a9028a4412fa595ebdad943067796277",
-  "sha256": "1c4e0b082c381fcfc694a93ad722df5a69b184d334792f8b2b65c4b2b53c3462",
-  "title": "One Way Street [Monotone]",
-  "artist": "siqlo",
   "level": "5 NORMAL→HARD",
   "comment": "推定★1.7 / 現在:NORMAL",
   "url": ""
