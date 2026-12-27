@@ -101,30 +101,80 @@ a = ability(played)
 random.seed(1); boots = sorted(r for r in (ability([random.choice(played) for _ in played]) for _ in range(300)) if r is not None)
 lo, hi = boots[int(len(boots) * .05)], boots[int(len(boots) * .95)]
 
-# --- 譜面の振り分け ---
-by_level = collections.defaultdict(list); n_owned = 0
+# --- 譜面の傾向(Claude_Skin の trend_cache.tsv): md5 -> [鍵数, ノーツ数, 密度, 同時押し, 縦連, ディレイ, 軸, ガチ押し, 皿, LN, ギミック] ---
+TREND = os.path.join(PLAYER, "data", "skins", "Claude_Skin", "_tools", "trend_cache.tsv")
+trend = {}
+if os.path.exists(TREND):
+    for l in open(TREND, encoding="utf-8"):
+        v = l.rstrip("\n").split("\t")
+        if len(v) == 12: trend[v[0]] = [float(x) for x in v[2:]]
+# 苦手な項目: (trend内の位置, ★の補正量)。苦手: 皿・軸 / やや苦手: 密度・縦連。補正の合計は ADJ_CAP まで
+WEAK = {"皿": (7, 0.3), "軸": (5, 0.3), "密度": (1, 0.2), "縦連": (3, 0.2)}
+ADJ_CAP = 0.6
+PRAC = {"sara": "6 皿・軸練習", "dens": "7 密度・縦連練習"}
+PRAC_GROUP = {"sara": ("皿", "軸"), "dens": ("密度", "縦連")}
+PRAC_RANGE = (-1.5, 0.0)   # 練習は得意レベルより易しい譜面で行う
+# 同じ★(整数に丸めた帯)の中で、その項目が上位1/3(0より大きい)なら「多い」とみなす
+bins = collections.defaultdict(list)
+for m, (star, *_r) in est.items():
+    if m in trend: bins[round(star)].append(m)
+thr = {}
+for bn, ms in bins.items():
+    for name, (ix, _w) in WEAK.items():
+        vals = sorted(trend[m][ix] for m in ms)
+        thr[(bn, name)] = vals[len(vals) * 2 // 3] if len(vals) >= 9 else None
+def pct(m, name):
+    """同じ★帯の中でその項目の上位1/3に入っていれば、帯内の順位(0〜1)。入っていなければ None"""
+    if m not in trend: return None
+    ix = WEAK[name][0]; v = trend[m][ix]; th = thr.get((round(est[m][0]), name))
+    if th is None or v <= 0 or v <= th: return None
+    return sum(1 for x in bins[round(est[m][0])] if trend[x][ix] <= v) / len(bins[round(est[m][0])])
+def weak_tags(m): return [n for n in WEAK if pct(m, n) is not None]
+def adjust(m): return min(ADJ_CAP, sum(WEAK[n][1] for n in weak_tags(m)))
+
+# --- 譜面の振り分け(★に苦手の補正を足して判定する) ---
+by_level = collections.defaultdict(list); n_owned = 0; cand = []
 for m, (star, conf, t0, a0) in est.items():
     if m not in chart: continue
     n_owned += 1
-    sha, t1, a1 = chart[m]; ct = best.get(sha); d = star - a
+    sha, t1, a1 = chart[m]; ct = best.get(sha); adj = adjust(m); d = star + adj - a
+    cand.append((m, star, t0, a0, sha, t1, a1, ct, adj, d))
     if ct in (None, "NoPlay", "Failed"):
         kind = "warm" if WARM[0] <= d < WARM[1] else "fit" if FIT[0] <= d < FIT[1] else "chal" if CHAL[0] <= d < CHAL[1] else None
     elif ct in UP:
         kind = UP[ct] if d < FIT[1] else None   # クリア済み: 適正の上限までなら、ランプ更新を狙える
     else: kind = None
     if not kind: continue
+    note = f" / 苦手補正+{adj:.1f}({'・'.join(weak_tags(m))})" if adj else ""
     e = {"md5": m, "sha256": sha, "title": t0 or t1, "artist": a0 or a1, "level": LAB[kind],
-         "comment": f"推定★{star:.1f} / 現在:{LAMP_NAME[ct]}", "url": ""}
+         "comment": f"推定★{star:.1f} / 現在:{LAMP_NAME[ct]}{note}", "url": ""}
     by_level[LAB[kind]].append(((LAMP_ORDER.get(ct, 9), abs(d), e["title"]), e))
 
-data, counts = [], {}
+data, counts, chosen = [], {}, set()
 for lab in LAB.values():
     items = sorted(by_level[lab], key=lambda x: x[0])
+    counts[lab] = f"{min(len(items), MAX_PER_LEVEL)}/{len(items)}"
+    for _, e in items[:MAX_PER_LEVEL]: data.append(e); chosen.add(e["md5"])
+
+# --- 苦手練習レベル: 得意レベルより少し易しい、苦手な項目の多い譜面(上のレベルに載った譜面は除く) ---
+prac = collections.defaultdict(list)
+for m, star, t0, a0, sha, t1, a1, ct, adj, d in cand:
+    if m in chosen or ct not in (None, "NoPlay", "Failed", "LightAssistEasy", "Easy"): continue
+    if not (a + PRAC_RANGE[0] <= star < a + PRAC_RANGE[1]): continue
+    sc = {g: max([pct(m, n) or 0 for n in names]) for g, names in PRAC_GROUP.items()}
+    g = max(sc, key=sc.get)
+    if sc[g] == 0: continue
+    tags = [n for n in PRAC_GROUP[g] if pct(m, n)]
+    e = {"md5": m, "sha256": sha, "title": t0 or t1, "artist": a0 or a1, "level": PRAC[g],
+         "comment": f"推定★{star:.1f} / 現在:{LAMP_NAME[ct]} / 練習:{'・'.join(tags)}", "url": ""}
+    prac[PRAC[g]].append(((LAMP_ORDER.get(ct, 9), -sc[g], e["title"]), e))
+for lab in PRAC.values():
+    items = sorted(prac[lab], key=lambda x: x[0])
     counts[lab] = f"{min(len(items), MAX_PER_LEVEL)}/{len(items)}"
     data += [e for _, e in items[:MAX_PER_LEVEL]]
 os.makedirs(OUT, exist_ok=True)
 json.dump(data, open(os.path.join(OUT, "data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-json.dump({"name": "個人用難易度表", "symbol": "me", "data_url": "data.json", "level_order": list(LAB.values())},
+json.dump({"name": "個人用難易度表", "symbol": "me", "data_url": "data.json", "level_order": list(LAB.values()) + list(PRAC.values())},
           open(os.path.join(OUT, "header.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 # 各難易度表で、得意レベルに相当するレベル帯(その表のレベルごとの★中央値が a±0.5 に入るレベル。なければ最も近いレベル)
 SYMBOL = {7: ("Satellite", "sl"), 2: ("発狂BMS", "★"), 3: ("NG発狂", "▼")}
