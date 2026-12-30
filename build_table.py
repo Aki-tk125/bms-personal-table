@@ -47,6 +47,8 @@ try:
         if os.path.exists(os.path.join(sd, f)): shutil.copy(os.path.join(sd, f), tmp)
     l = sqlite3.connect(os.path.join(tmp, "library.db")); s = sqlite3.connect(os.path.join(tmp, "score.db"))
     best = dict(s.execute("select chart_sha256, clear_type from score_best"))
+    lamps = collections.defaultdict(list)   # 同じ譜面に複数の記録があるときのため
+    for sh, c in s.execute("select chart_sha256, clear_type from score_best"): lamps[sh].append(c)
     chart = {}   # md5 -> (sha256, title, artist)
     for sh, m, t, a in l.execute("select sha256, md5, title, artist from charts"): chart.setdefault(m, (sh, t, a))
     tbl_entries = list(l.execute("select table_id, level, md5 from difficulty_table_entries where table_id in (7,2,3,10,13)"))
@@ -172,9 +174,51 @@ for lab in PRAC.values():
     items = sorted(prac[lab], key=lambda x: x[0])
     counts[lab] = f"{min(len(items), MAX_PER_LEVEL)}/{len(items)}"
     data += [e for _, e in items[:MAX_PER_LEVEL]]
+# --- マイルストーン: 現在の段階で、まだ目標ランプに届いていない譜面(他のレベルと重複してよい) ---
+# (表の id, レベル, 目標ランプ, 名前, [第1段階, 第2段階, 第3段階の目標曲数])
+GOALS = [(2, "2", "Normal", "発狂★2 NORMAL", [30, 40, None]), (2, "3", "Normal", "発狂★3 NORMAL", [None, 20, 30]),
+         (2, "4", "Easy", "発狂★4 EASY", [46, 50, None]), (2, "5", "Easy", "発狂★5 EASY", [35, 45, 50]),
+         (2, "6", "Easy", "発狂★6 EASY", [None, 15, 25]), (7, "3", "Easy", "sl3 EASY", [120, 150, None]),
+         (7, "4", "Easy", "sl4 EASY", [90, 120, 150]), (7, "5", "Easy", "sl5 EASY", [None, 50, 80])]
+# 段階ごとの技術練習: (名前, 傾向の項目, ★の範囲)
+DRILL = [("縦連練習", "縦連", (0.0, 3.5)), ("皿練習", "皿", (3.5, 4.5)), ("密度練習", "密度", (3.5, 5.0))]
+DRILL_MAX = 30
+RANK = {"Failed": 1, "AssistEasy": 2, "LightAssistEasy": 2, "Easy": 3, "Normal": 4, "Hard": 5, "ExHard": 6, "FullCombo": 7, "Perfect": 8, "Max": 9}
+def lamp(sh):
+    return max(lamps.get(sh, []), key=lambda c: RANK.get(c, 0), default=None)
+status = []
+for tid, lv, target, name, goals in GOALS:
+    ms = {m for t_id, v, m in tbl_entries if t_id == tid and v == lv}
+    done = sum(1 for m in ms if m in chart and RANK.get(lamp(chart[m][0]), 0) >= RANK[target])
+    status.append((ms, target, name, goals, done))
+stage = next((i for i in range(3) if any(g[i] and done < g[i] for _, _, _, g, done in status)), 2)
+mile = []
+def add_level(label, items):
+    if not items: return
+    mile.append(label)
+    counts[label] = f"{min(len(items), MAX_PER_LEVEL)}/{len(items)}"
+    data.extend(dict(e, level=label) for _, e in sorted(items, key=lambda x: x[0])[:MAX_PER_LEVEL])
+def entry(m, note):
+    sh, t, ar = chart[m]; star = est.get(m)
+    head = f"推定★{star[0]:.1f} / " if star else ""
+    return {"md5": m, "sha256": sh, "title": t, "artist": ar, "comment": f"{head}現在:{LAMP_NAME.get(lamp(sh), lamp(sh))} / {note}", "url": ""}
+for ms, target, name, goals, done in status:
+    goal = goals[stage]
+    print(f"第{stage + 1}段階 {name}: {done}/{goal or '-'}")
+    if not goal or done >= goal: continue
+    items = []
+    for m in ms:
+        if m not in chart or RANK.get(lamp(chart[m][0]), 0) >= RANK[target]: continue
+        e = entry(m, f"目標:{name} {done}/{goal}")
+        items.append(((min(RANK.get(lamp(chart[m][0]), 0), 4), est.get(m, (99,))[0], e["title"]), e))
+    add_level(f"M{stage + 1} {name}", items)
+dname, key, (dlo, dhi) = DRILL[stage]
+drill = [((-pct(m, key), m), entry(m, f"練習:{key}")) for m, v in est.items() if m in chart and dlo <= v[0] <= dhi and pct(m, key)]
+add_level(f"M{stage + 1} {dname}", sorted(drill, key=lambda x: x[0])[:DRILL_MAX])
+
 os.makedirs(OUT, exist_ok=True)
 json.dump(data, open(os.path.join(OUT, "data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-json.dump({"name": "個人用難易度表", "symbol": "me", "data_url": "data.json", "level_order": list(LAB.values()) + list(PRAC.values())},
+json.dump({"name": "個人用難易度表", "symbol": "me", "data_url": "data.json", "level_order": list(LAB.values()) + list(PRAC.values()) + mile},
           open(os.path.join(OUT, "header.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 # 各難易度表で、得意レベルに相当するレベル帯(その表のレベルごとの★中央値が a±0.5 に入るレベル。なければ最も近いレベル)
 SYMBOL = {7: ("Satellite", "sl"), 2: ("発狂BMS", "★"), 3: ("NG発狂", "▼")}
